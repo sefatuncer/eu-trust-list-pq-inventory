@@ -1,0 +1,36 @@
+Lists re-signed per variant: {'classical': 30, 'pq': 30, 'pq-xmlsec-uri': 30, 'hybrid': 30, 'hybrid-xmlsec-uri': 30, 'counter-control': 30, 'stripped': 30}
+check	classical	pq	pq-xmlsec-uri	hybrid	hybrid-xmlsec-uri	counter-control	stripped
+DSS 6.5.1 (counter signature)	-	-	-	-	-	30	-
+DSS 6.5.1 (main signature)	30	0	0	0	0	30	30
+signxml 5.3.1 (main signature)	30	0	0	30	30	30	30
+xmlsec1 1.3.13 (counter signature)	-	-	-	0	0	30	-
+xmlsec1 1.3.13 (main signature)	30	0	0	30	30	30	30
+xmlsec1 1.3.13 --enable-ml-dsa (counter signature)	-	-	-	0	30	30	-
+xmlsec1 1.3.13 --enable-ml-dsa (main signature)	30	0	30	30	30	30	30
+
+Schema of ETSI TS 119 612 V2.4.1 with the XAdES schema:
+  original: 30 valid
+  classical: 30 valid
+  pq: 30 valid
+  pq-xmlsec-uri: 30 valid
+  hybrid: 30 valid
+  hybrid-xmlsec-uri: 30 valid
+  counter-control: 30 valid
+  stripped: 30 valid
+  parallel: 30 invalid: Element '{http://www.w3.org/2000/09/xmldsig#}Signature': This
+  control: 30 invalid: Element '{http://uri.etsi.org/01903/v1.3.2#}Undeclared': This
+
+Reasons for rejection:
+  DSS 6.5.1, hybrid: ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-
+  DSS 6.5.1, hybrid-xmlsec-uri: ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmld
+  DSS 6.5.1, pq: ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-
+  DSS 6.5.1, pq-xmlsec-uri: ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmld
+  signxml 5.3.1, pq: rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+  signxml 5.3.1, pq-xmlsec-uri: rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+
+JAdES (DSS 6.5.1):
+  jades/es256.jws main ECDSA_SHA256 intact=true valid=true TOTAL_PASSED null
+  jades/ml-dsa-65.jws main null intact=false valid=false INDETERMINATE NO_SIGNING_CERTIFICATE_FOUND
+
+Bytes added by the pq signature relative to the classical one: 11149 to 11149, 0.17% to 16.77% of a list
+Bytes added by the hybrid signature relative to the classical one: 13754 to 13754, 0.21% to 20.69% of a list

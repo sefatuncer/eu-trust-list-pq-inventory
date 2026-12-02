@@ -17,8 +17,9 @@ The tool downloads the EU list of trusted lists (LOTL) and every XML trusted lis
 | `inventory/project_renewals.py` | Projects the classical renewals of the anchors and the national list signers if they keep their present validity periods |
 | `inventory/verify_signatures.py` | Verifies the XML signature of the LOTL and of every national list against the certificates that the LOTL names for it |
 | `inventory/add_manual_copy.py` | Adds a list that another client retrieved to a snapshot and records it in the manifest |
+| `experiment/` | Post-quantum signing experiment: re-signs the lists with test keys and checks them with four verifiers (see below) |
 | `data/tl-2026-12-02/` | Snapshot of 2 December 2026: the LOTL, 30 XML lists (29 national lists and the UK list) and `manifest.json` |
-| `results/` | Outputs of the commands below for this snapshot |
+| `results/` | Outputs of the commands below for this snapshot. `results/pq-signing-2026-12-02/` holds the outputs of the experiment |
 
 ## Counting rules
 
@@ -81,6 +82,51 @@ A new snapshot is taken with `python -I inventory/inventory.py fetch data/tl-YYY
 
 `counts_keys.py` repeats the projection for ML-DSA-87 (2,592 and 4,627 bytes).
 
+## Post-quantum signing experiment
+
+The experiment asks how today's verifiers treat a trusted list that carries an ML-DSA signature. The private keys of the scheme operators are not available, so `experiment/resign_lists.py` replaces the enveloped XAdES signature of the LOTL and of the 29 national lists with test signatures and leaves the content of the lists unchanged. The test certificates are self-signed and every verifier trusts them directly, as a relying party trusts the signer certificates that the LOTL names. Each list is written in seven variants.
+
+| Variant | Signature |
+|---|---|
+| `classical` | XAdES baseline B-B, ECDSA P-256 with SHA-256 |
+| `pq` | the same construction with ML-DSA-65 under `http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65`, the URI of draft-eastlake-rfc9231bis-xmlsec-uris-11 |
+| `pq-xmlsec-uri` | ML-DSA-65 under `http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65`, the URI of the released xmlsec1 1.3.13 |
+| `hybrid` | the classical signature with an ML-DSA-65 XAdES countersignature (draft URI) in its unsigned properties |
+| `hybrid-xmlsec-uri` | the same with the xmlsec1 URI |
+| `counter-control` | the classical signature with an ECDSA P-256 countersignature |
+| `stripped` | the hybrid with the countersignature removed |
+
+Two compact JAdES signatures over a small JSON payload, ES256 and ML-DSA-65 (RFC 9964), test the JSON side.
+
+The verifiers are signxml 5.3.1 (Python), xmlsec1 1.3.13 against OpenSSL 3.5.9 in its default build and with `--enable-ml-dsa`, and DSS 6.5.1 (Java 21, Santuario 3.0.6, Bouncy Castle 1.86) with its default validation policy. `experiment/Dockerfile` builds xmlsec1 from the release tarball, whose SHA-256 it pins, and DSS from Maven Central. The containers run without network access. Each cell counts the lists, out of 30, whose signature the verifier accepts (`results/pq-signing-2026-12-02/summary.txt`).
+
+| Verifier | classical | pq | pq-xmlsec-uri | hybrid | hybrid-xmlsec-uri | counter-control | stripped |
+|---|---|---|---|---|---|---|---|
+| signxml 5.3.1 | 30 | 0 | 0 | 30 | 30 | 30 | 30 |
+| xmlsec1 1.3.13, default | 30 | 0 | 0 | 30 (countersignature 0) | 30 (countersignature 0) | 30 (30) | 30 |
+| xmlsec1 1.3.13, `--enable-ml-dsa` | 30 | 0 | 30 | 30 (countersignature 0) | 30 (countersignature 30) | 30 (30) | 30 |
+| DSS 6.5.1 | 30 | 0 | 0 | 0 | 0 | 30 (30) | 30 |
+
+- signxml reports an unrecognized signature method for both ML-DSA URIs. xmlsec1 1.3.13 implements ML-DSA only in its experimental build and only under its own URI. Under that URI it verifies all ML-DSA signatures and countersignatures, which cross-checks the construction.
+- DSS stops with an error for every list that contains an ML-DSA signature (`The requested algorithm ... does not exist`), including the hybrid lists, whose classical signature it accepts when the countersignature is classical (`counter-control`). It also fails to load the ML-DSA test certificate, which Bouncy Castle and the JDK parse. It reports the ML-DSA JAdES signature as INDETERMINATE, NO_SIGNING_CERTIFICATE_FOUND, and the ES256 one as TOTAL_PASSED.
+- signxml and xmlsec1 verify the first signature in the document and do not look at the countersignature unless asked to, so removing it (`stripped`) changes nothing for them.
+- All variants are valid against the schema of ETSI TS 119 612 V2.4.1 with the XAdES schema loaded. A second `ds:Signature` element, as two parallel signatures would need, is not, because the schema admits one signature per list. An undeclared element inside the countersignature is reported as an error, which shows that the XAdES content is validated.
+- An ML-DSA-65 signature makes a list 11,149 bytes larger than an ECDSA P-256 one. The hybrid adds 13,754 bytes, between 0.21% and 20.69% of a list.
+
+```sh
+O=<new empty directory>; S=<directory with the four schemas named in check_schema.py>
+python -I experiment/resign_lists.py data/tl-2026-12-02 $O > $O/resign.txt
+python -I experiment/verify_signxml.py $O > $O/signxml.txt
+python -I experiment/check_schema.py $S $O data/tl-2026-12-02 > $O/schema.txt
+docker build -t pqtl-verifiers experiment
+docker run --rm --network none -v "$O:/work:ro" -v "$PWD/experiment:/exp:ro" pqtl-verifiers sh /exp/run_xmlsec.sh /work > $O/xmlsec-default.txt
+docker run --rm --network none -v "$O:/work:ro" -v "$PWD/experiment:/exp:ro" pqtl-verifiers sh -c "LD_LIBRARY_PATH=/opt/xmlsec1-ml-dsa/lib sh /exp/run_xmlsec.sh /work /opt/xmlsec1-ml-dsa/bin/xmlsec1" > $O/xmlsec-ml-dsa.txt
+docker run --rm --network none -v "$O:/work:ro" pqtl-verifiers sh -c 'cd /work && java -cp "/opt/dss/target/classes:/opt/dss/target/lib/*" ValidateLists /work/certs classical/*.xml pq/*.xml pq-xmlsec-uri/*.xml hybrid/*.xml hybrid-xmlsec-uri/*.xml counter-control/*.xml stripped/*.xml jades/*.jws' > $O/dss.txt
+python -I experiment/summarize.py $O
+```
+
+The keys and the signing time are new in every run, so the signed files differ from run to run while the outcomes and sizes repeat. The signed lists are not stored in this repository.
+
 ## Licence
 
-The code in `inventory/` is under the MIT licence (`LICENSE`). The lists in `data/`, and the data that `results/` extracts from them, remain subject to the terms of their publishers.
+The code in `inventory/` and `experiment/` is under the MIT licence (`LICENSE`). The lists in `data/`, and the data that `results/` extracts from them, remain subject to the terms of their publishers.

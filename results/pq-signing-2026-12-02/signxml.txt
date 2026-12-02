@@ -1,0 +1,218 @@
+signxml 5.3.1 lxml 6.2.1 cryptography 51.0.0
+classical	AT	valid
+classical	BE	valid
+classical	BG	valid
+classical	CZ	valid
+classical	DE	valid
+classical	DK	valid
+classical	EE	valid
+classical	EL	valid
+classical	ES	valid
+classical	eu-lotl	valid
+classical	FI	valid
+classical	FR	valid
+classical	HR	valid
+classical	HU	valid
+classical	IE	valid
+classical	IS	valid
+classical	IT	valid
+classical	LI	valid
+classical	LT	valid
+classical	LU	valid
+classical	LV	valid
+classical	MT	valid
+classical	NL	valid
+classical	NO	valid
+classical	PL	valid
+classical	PT	valid
+classical	RO	valid
+classical	SE	valid
+classical	SI	valid
+classical	SK	valid
+summary	classical	30	valid
+pq	AT	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	BE	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	BG	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	CZ	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	DE	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	DK	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	EE	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	EL	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	ES	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	eu-lotl	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	FI	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	FR	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	HR	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	HU	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	IE	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	IS	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	IT	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	LI	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	LT	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	LU	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	LV	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	MT	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	NL	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	NO	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	PL	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	PT	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	RO	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	SE	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	SI	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq	SK	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+summary	pq	30	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	AT	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	BE	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	BG	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	CZ	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	DE	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	DK	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	EE	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	EL	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	ES	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	eu-lotl	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	FI	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	FR	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	HR	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	HU	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	IE	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	IS	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	IT	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	LI	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	LT	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	LU	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	LV	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	MT	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	NL	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	NO	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	PL	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	PT	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	RO	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	SE	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	SI	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+pq-xmlsec-uri	SK	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+summary	pq-xmlsec-uri	30	rejected, InvalidInput: Unrecognized SignatureMethod: http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65
+hybrid	AT	valid
+hybrid	BE	valid
+hybrid	BG	valid
+hybrid	CZ	valid
+hybrid	DE	valid
+hybrid	DK	valid
+hybrid	EE	valid
+hybrid	EL	valid
+hybrid	ES	valid
+hybrid	eu-lotl	valid
+hybrid	FI	valid
+hybrid	FR	valid
+hybrid	HR	valid
+hybrid	HU	valid
+hybrid	IE	valid
+hybrid	IS	valid
+hybrid	IT	valid
+hybrid	LI	valid
+hybrid	LT	valid
+hybrid	LU	valid
+hybrid	LV	valid
+hybrid	MT	valid
+hybrid	NL	valid
+hybrid	NO	valid
+hybrid	PL	valid
+hybrid	PT	valid
+hybrid	RO	valid
+hybrid	SE	valid
+hybrid	SI	valid
+hybrid	SK	valid
+summary	hybrid	30	valid
+hybrid-xmlsec-uri	AT	valid
+hybrid-xmlsec-uri	BE	valid
+hybrid-xmlsec-uri	BG	valid
+hybrid-xmlsec-uri	CZ	valid
+hybrid-xmlsec-uri	DE	valid
+hybrid-xmlsec-uri	DK	valid
+hybrid-xmlsec-uri	EE	valid
+hybrid-xmlsec-uri	EL	valid
+hybrid-xmlsec-uri	ES	valid
+hybrid-xmlsec-uri	eu-lotl	valid
+hybrid-xmlsec-uri	FI	valid
+hybrid-xmlsec-uri	FR	valid
+hybrid-xmlsec-uri	HR	valid
+hybrid-xmlsec-uri	HU	valid
+hybrid-xmlsec-uri	IE	valid
+hybrid-xmlsec-uri	IS	valid
+hybrid-xmlsec-uri	IT	valid
+hybrid-xmlsec-uri	LI	valid
+hybrid-xmlsec-uri	LT	valid
+hybrid-xmlsec-uri	LU	valid
+hybrid-xmlsec-uri	LV	valid
+hybrid-xmlsec-uri	MT	valid
+hybrid-xmlsec-uri	NL	valid
+hybrid-xmlsec-uri	NO	valid
+hybrid-xmlsec-uri	PL	valid
+hybrid-xmlsec-uri	PT	valid
+hybrid-xmlsec-uri	RO	valid
+hybrid-xmlsec-uri	SE	valid
+hybrid-xmlsec-uri	SI	valid
+hybrid-xmlsec-uri	SK	valid
+summary	hybrid-xmlsec-uri	30	valid
+counter-control	AT	valid
+counter-control	BE	valid
+counter-control	BG	valid
+counter-control	CZ	valid
+counter-control	DE	valid
+counter-control	DK	valid
+counter-control	EE	valid
+counter-control	EL	valid
+counter-control	ES	valid
+counter-control	eu-lotl	valid
+counter-control	FI	valid
+counter-control	FR	valid
+counter-control	HR	valid
+counter-control	HU	valid
+counter-control	IE	valid
+counter-control	IS	valid
+counter-control	IT	valid
+counter-control	LI	valid
+counter-control	LT	valid
+counter-control	LU	valid
+counter-control	LV	valid
+counter-control	MT	valid
+counter-control	NL	valid
+counter-control	NO	valid
+counter-control	PL	valid
+counter-control	PT	valid
+counter-control	RO	valid
+counter-control	SE	valid
+counter-control	SI	valid
+counter-control	SK	valid
+summary	counter-control	30	valid
+stripped	AT	valid
+stripped	BE	valid
+stripped	BG	valid
+stripped	CZ	valid
+stripped	DE	valid
+stripped	DK	valid
+stripped	EE	valid
+stripped	EL	valid
+stripped	ES	valid
+stripped	eu-lotl	valid
+stripped	FI	valid
+stripped	FR	valid
+stripped	HR	valid
+stripped	HU	valid
+stripped	IE	valid
+stripped	IS	valid
+stripped	IT	valid
+stripped	LI	valid
+stripped	LT	valid
+stripped	LU	valid
+stripped	LV	valid
+stripped	MT	valid
+stripped	NL	valid
+stripped	NO	valid
+stripped	PL	valid
+stripped	PT	valid
+stripped	RO	valid
+stripped	SE	valid
+stripped	SI	valid
+stripped	SK	valid
+summary	stripped	30	valid

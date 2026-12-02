@@ -1,0 +1,10 @@
+summary	original	30	valid
+summary	classical	30	valid
+summary	pq	30	valid
+summary	pq-xmlsec-uri	30	valid
+summary	hybrid	30	valid
+summary	hybrid-xmlsec-uri	30	valid
+summary	counter-control	30	valid
+summary	stripped	30	valid
+summary	parallel	30	invalid: Element '{http://www.w3.org/2000/09/xmldsig#}Signature': This element is not expected.
+summary	control	30	invalid: Element '{http://uri.etsi.org/01903/v1.3.2#}Undeclared': This element is not expected.

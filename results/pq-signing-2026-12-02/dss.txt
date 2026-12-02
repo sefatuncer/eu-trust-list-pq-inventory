@@ -1,0 +1,247 @@
+openjdk version "21.0.13.1" 2026-11-17
+trusted	ecdsa-p256.pem	loaded
+trusted	ml-dsa-65.pem	ERROR DSSException: Unable to load CertificateFactory for the given File. All security providers have failed. More detail in debug mode.
+trusted	ml-dsa-65.pem	BC parses it, signature algorithm ML-DSA-65
+trusted	ml-dsa-65.pem	JDK parses it, signature algorithm ML-DSA-65
+classical/AT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/BE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/BG.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/CZ.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/DE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/DK.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/EE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/EL.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/ES.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/FI.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/FR.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/HR.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/HU.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/IE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/IS.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/IT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/LI.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/LT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/LU.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/LV.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/MT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/NL.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/NO.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/PL.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/PT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/RO.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/SE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/SI.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/SK.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+classical/eu-lotl.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+pq/AT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/BE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/BG.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/CZ.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/DE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/DK.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/EE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/EL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/ES.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/FI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/FR.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/HR.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/HU.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/IE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/IS.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/IT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/LI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/LT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/LU.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/LV.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/MT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/NL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/NO.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/PL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/PT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/RO.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/SE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/SI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/SK.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq/eu-lotl.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/AT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/BE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/BG.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/CZ.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/DE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/DK.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/EE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/EL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/ES.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/FI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/FR.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/HR.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/HU.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/IE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/IS.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/IT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/LI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/LT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/LU.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/LV.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/MT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/NL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/NO.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/PL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/PT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/RO.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/SE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/SI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/SK.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+pq-xmlsec-uri/eu-lotl.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/AT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/BE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/BG.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/CZ.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/DE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/DK.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/EE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/EL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/ES.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/FI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/FR.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/HR.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/HU.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/IE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/IS.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/IT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/LI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/LT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/LU.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/LV.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/MT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/NL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/NO.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/PL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/PT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/RO.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/SE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/SI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/SK.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid/eu-lotl.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/AT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/BE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/BG.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/CZ.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/DE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/DK.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/EE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/EL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/ES.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/FI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/FR.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/HR.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/HU.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/IE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/IS.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/IT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/LI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/LT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/LU.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/LV.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/MT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/NL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/NO.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/PL.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/PT.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/RO.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/SE.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/SI.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/SK.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+hybrid-xmlsec-uri/eu-lotl.xml	-	ERROR DSSException: Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65 does not exist.
+counter-control/AT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/AT.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/BE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/BE.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/BG.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/BG.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/CZ.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/CZ.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/DE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/DE.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/DK.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/DK.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/EE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/EE.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/EL.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/EL.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/ES.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/ES.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/FI.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/FI.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/FR.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/FR.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/HR.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/HR.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/HU.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/HU.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/IE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/IE.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/IS.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/IS.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/IT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/IT.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/LI.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/LI.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/LT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/LT.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/LU.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/LU.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/LV.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/LV.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/MT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/MT.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/NL.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/NL.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/NO.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/NO.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/PL.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/PL.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/PT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/PT.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/RO.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/RO.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/SE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/SE.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/SI.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/SI.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/SK.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/SK.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/eu-lotl.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+counter-control/eu-lotl.xml	counter	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/AT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/BE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/BG.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/CZ.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/DE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/DK.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/EE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/EL.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/ES.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/FI.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/FR.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/HR.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/HU.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/IE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/IS.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/IT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/LI.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/LT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/LU.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/LV.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/MT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/NL.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/NO.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/PL.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/PT.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/RO.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/SE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/SI.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/SK.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+stripped/eu-lotl.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+jades/es256.jws	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+jades/ml-dsa-65.jws	main	null	intact=false	valid=false	INDETERMINATE	NO_SIGNING_CERTIFICATE_FOUND	There is no candidate for the signing certificate! | The reference data object is not intact! | The algorithm ? is not authorised for signature creation! | The digest algorithm has been not identified for jws signing input!
