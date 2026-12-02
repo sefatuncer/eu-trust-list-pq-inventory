@@ -1,0 +1,150 @@
+strict	classical/eu-lotl.xml	true	TOTAL_PASSED null	0
+strict	classical/AT.xml	true	TOTAL_PASSED null	102
+strict	classical/BE.xml	true	TOTAL_PASSED null	145
+strict	classical/BG.xml	true	TOTAL_PASSED null	113
+strict	classical/CZ.xml	true	TOTAL_PASSED null	550
+strict	classical/DE.xml	true	TOTAL_PASSED null	980
+strict	classical/DK.xml	true	TOTAL_PASSED null	16
+strict	classical/EE.xml	true	TOTAL_PASSED null	67
+strict	classical/EL.xml	true	TOTAL_PASSED null	133
+strict	classical/ES.xml	true	TOTAL_PASSED null	483
+strict	classical/FI.xml	true	TOTAL_PASSED null	20
+strict	classical/FR.xml	true	TOTAL_PASSED null	375
+strict	classical/HR.xml	true	TOTAL_PASSED null	46
+strict	classical/HU.xml	true	TOTAL_PASSED null	372
+strict	classical/IE.xml	true	TOTAL_PASSED null	16
+strict	classical/IS.xml	true	TOTAL_PASSED null	10
+strict	classical/IT.xml	true	TOTAL_PASSED null	555
+strict	classical/LI.xml	true	TOTAL_PASSED null	10
+strict	classical/LT.xml	true	TOTAL_PASSED null	88
+strict	classical/LU.xml	true	TOTAL_PASSED null	32
+strict	classical/LV.xml	true	TOTAL_PASSED null	43
+strict	classical/MT.xml	true	TOTAL_PASSED null	12
+strict	classical/NL.xml	true	TOTAL_PASSED null	110
+strict	classical/NO.xml	true	TOTAL_PASSED null	54
+strict	classical/PL.xml	true	TOTAL_PASSED null	146
+strict	classical/PT.xml	true	TOTAL_PASSED null	114
+strict	classical/RO.xml	true	TOTAL_PASSED null	196
+strict	classical/SE.xml	true	TOTAL_PASSED null	16
+strict	classical/SI.xml	true	TOTAL_PASSED null	106
+strict	classical/SK.xml	true	TOTAL_PASSED null	301
+strict	counter-control/eu-lotl.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/AT.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/BE.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/BG.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/CZ.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/DE.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/DK.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/EE.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/EL.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/ES.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/FI.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/FR.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/HR.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/HU.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/IE.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/IS.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/IT.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/LI.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/LT.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/LU.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/LV.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/MT.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/NL.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/NO.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/PL.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/PT.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/RO.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/SE.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/SI.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	counter-control/SK.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+strict	hybrid/eu-lotl.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/AT.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/BE.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/BG.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/CZ.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/DE.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/DK.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/EE.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/EL.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/ES.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/FI.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/FR.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/HR.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/HU.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/IE.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/IS.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/IT.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/LI.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/LT.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/LU.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/LV.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/MT.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/NL.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/NO.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/PL.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/PT.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/RO.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/SE.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/SI.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	hybrid/SK.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+strict	stripped/eu-lotl.xml	true	TOTAL_PASSED null	0
+strict	stripped/AT.xml	true	TOTAL_PASSED null	102
+strict	stripped/BE.xml	true	TOTAL_PASSED null	145
+strict	stripped/BG.xml	true	TOTAL_PASSED null	113
+strict	stripped/CZ.xml	true	TOTAL_PASSED null	550
+strict	stripped/DE.xml	true	TOTAL_PASSED null	980
+strict	stripped/DK.xml	true	TOTAL_PASSED null	16
+strict	stripped/EE.xml	true	TOTAL_PASSED null	67
+strict	stripped/EL.xml	true	TOTAL_PASSED null	133
+strict	stripped/ES.xml	true	TOTAL_PASSED null	483
+strict	stripped/FI.xml	true	TOTAL_PASSED null	20
+strict	stripped/FR.xml	true	TOTAL_PASSED null	375
+strict	stripped/HR.xml	true	TOTAL_PASSED null	46
+strict	stripped/HU.xml	true	TOTAL_PASSED null	372
+strict	stripped/IE.xml	true	TOTAL_PASSED null	16
+strict	stripped/IS.xml	true	TOTAL_PASSED null	10
+strict	stripped/IT.xml	true	TOTAL_PASSED null	555
+strict	stripped/LI.xml	true	TOTAL_PASSED null	10
+strict	stripped/LT.xml	true	TOTAL_PASSED null	88
+strict	stripped/LU.xml	true	TOTAL_PASSED null	32
+strict	stripped/LV.xml	true	TOTAL_PASSED null	43
+strict	stripped/MT.xml	true	TOTAL_PASSED null	12
+strict	stripped/NL.xml	true	TOTAL_PASSED null	110
+strict	stripped/NO.xml	true	TOTAL_PASSED null	54
+strict	stripped/PL.xml	true	TOTAL_PASSED null	146
+strict	stripped/PT.xml	true	TOTAL_PASSED null	114
+strict	stripped/RO.xml	true	TOTAL_PASSED null	196
+strict	stripped/SE.xml	true	TOTAL_PASSED null	16
+strict	stripped/SI.xml	true	TOTAL_PASSED null	106
+strict	stripped/SK.xml	true	TOTAL_PASSED null	301
+strict	tampered/eu-lotl.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/AT.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/BE.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/BG.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/CZ.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/DE.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/DK.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/EE.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/EL.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/ES.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/FI.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/FR.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/HR.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/HU.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/IE.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/IS.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/IT.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/LI.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/LT.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/LU.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/LV.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/MT.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/NL.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/NO.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/PL.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/PT.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/RO.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/SE.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/SI.xml	false	TOTAL_FAILED HASH_FAILURE	0
+strict	tampered/SK.xml	false	TOTAL_FAILED HASH_FAILURE	0

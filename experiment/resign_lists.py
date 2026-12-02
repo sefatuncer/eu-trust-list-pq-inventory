@@ -3,7 +3,7 @@
 Usage: python -I experiment/resign_lists.py <snapshot dir> <output dir>
 
 The lists keep their content. Only the enveloped XAdES signature is replaced, because the private keys of the
-scheme operators are not available. Four variants of every list are written:
+scheme operators are not available. Eight variants of every list are written:
 
   classical/  XAdES baseline B-B signature with ECDSA P-256 and SHA-256
   pq/         the same construction signed with ML-DSA-65 under the URI of draft-eastlake-rfc9231bis-xmlsec-uris-11
@@ -13,6 +13,8 @@ scheme operators are not available. Four variants of every list are written:
               effect of the countersignature structure from that of its algorithm
   hybrid/     the classical signature with an ML-DSA-65 XAdES countersignature in its unsigned properties
   stripped/   the hybrid with the countersignature removed
+  tampered/   the classical variant with its sequence number changed after signing, a negative control that
+              every verifier must reject
 
 Two compact JAdES signatures over a small JSON payload (ES256 and ML-DSA-65, RFC 9964) are written to jades/.
 The test certificates are self-signed and are written to certs/. A verifier that trusts them plays the role of a
@@ -46,6 +48,7 @@ ML_DSA_65 = "http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65"
 ML_DSA_65_XMLSEC = "http://www.aleksey.com/xmlsec/2025/12/xmldsig-more#ml-dsa-65"
 SIGNED_PROPS_TYPE = "http://uri.etsi.org/01903#SignedProperties"
 COUNTERSIGNED_TYPE = "http://uri.etsi.org/01903#CountersignedSignature"
+TSL = "http://uri.etsi.org/02231/v2#"
 TSL_SIGNING_EKU = ObjectIdentifier("0.4.0.2231.3.0")  # id-tsl-kp-tslSigning, ETSI TS 119 612
 
 PARSER = etree.XMLParser(resolve_entities=False, no_network=True, huge_tree=True, remove_blank_text=False)
@@ -221,6 +224,9 @@ def main():
         t = copy.deepcopy(base)
         sign_list(t, ecdsa, signing_time)
         sizes["classical"] = write(t, out / "classical" / name)
+        seq = t.getroot().find(".//{%s}TSLSequenceNumber" % TSL)
+        seq.text = str(int(seq.text) + 1)
+        write(t, out / "tampered" / name)
         t = copy.deepcopy(base)
         sign_list(t, pq, signing_time)
         sizes["pq"] = write(t, out / "pq" / name)

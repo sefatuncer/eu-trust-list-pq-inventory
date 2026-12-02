@@ -28,4 +28,4 @@ SE.xml 109601 {'classical': 106988, 'pq': 118137, 'hybrid': 120742, 'stripped': 
 SI.xml 692628 {'classical': 682670, 'pq': 693819, 'hybrid': 696424, 'stripped': 682670}
 SK.xml 1213298 {'classical': 1211202, 'pq': 1222351, 'hybrid': 1224956, 'stripped': 1211202}
 eu-lotl.xml 487834 {'classical': 484354, 'pq': 495503, 'hybrid': 498108, 'stripped': 484354}
-signing time 2026-12-02T18:44:31Z lists 30
+signing time 2026-12-02T19:14:51Z lists 30

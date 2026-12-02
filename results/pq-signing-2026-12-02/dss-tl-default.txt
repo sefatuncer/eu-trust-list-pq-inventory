@@ -1,0 +1,150 @@
+default	classical/eu-lotl.xml	true	TOTAL_PASSED null	0
+default	classical/AT.xml	true	TOTAL_PASSED null	102
+default	classical/BE.xml	true	TOTAL_PASSED null	145
+default	classical/BG.xml	true	TOTAL_PASSED null	113
+default	classical/CZ.xml	true	TOTAL_PASSED null	550
+default	classical/DE.xml	true	TOTAL_PASSED null	980
+default	classical/DK.xml	true	TOTAL_PASSED null	16
+default	classical/EE.xml	true	TOTAL_PASSED null	67
+default	classical/EL.xml	true	TOTAL_PASSED null	133
+default	classical/ES.xml	true	TOTAL_PASSED null	483
+default	classical/FI.xml	true	TOTAL_PASSED null	20
+default	classical/FR.xml	true	TOTAL_PASSED null	375
+default	classical/HR.xml	true	TOTAL_PASSED null	46
+default	classical/HU.xml	true	TOTAL_PASSED null	372
+default	classical/IE.xml	true	TOTAL_PASSED null	16
+default	classical/IS.xml	true	TOTAL_PASSED null	10
+default	classical/IT.xml	true	TOTAL_PASSED null	555
+default	classical/LI.xml	true	TOTAL_PASSED null	10
+default	classical/LT.xml	true	TOTAL_PASSED null	88
+default	classical/LU.xml	true	TOTAL_PASSED null	32
+default	classical/LV.xml	true	TOTAL_PASSED null	43
+default	classical/MT.xml	true	TOTAL_PASSED null	12
+default	classical/NL.xml	true	TOTAL_PASSED null	110
+default	classical/NO.xml	true	TOTAL_PASSED null	54
+default	classical/PL.xml	true	TOTAL_PASSED null	146
+default	classical/PT.xml	true	TOTAL_PASSED null	114
+default	classical/RO.xml	true	TOTAL_PASSED null	196
+default	classical/SE.xml	true	TOTAL_PASSED null	16
+default	classical/SI.xml	true	TOTAL_PASSED null	106
+default	classical/SK.xml	true	TOTAL_PASSED null	301
+default	counter-control/eu-lotl.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	0
+default	counter-control/AT.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	102
+default	counter-control/BE.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	145
+default	counter-control/BG.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	113
+default	counter-control/CZ.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	550
+default	counter-control/DE.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	980
+default	counter-control/DK.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	16
+default	counter-control/EE.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	67
+default	counter-control/EL.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	133
+default	counter-control/ES.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	483
+default	counter-control/FI.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	20
+default	counter-control/FR.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	375
+default	counter-control/HR.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	46
+default	counter-control/HU.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	372
+default	counter-control/IE.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	16
+default	counter-control/IS.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	10
+default	counter-control/IT.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	555
+default	counter-control/LI.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	10
+default	counter-control/LT.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	88
+default	counter-control/LU.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	32
+default	counter-control/LV.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	43
+default	counter-control/MT.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	12
+default	counter-control/NL.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	110
+default	counter-control/NO.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	54
+default	counter-control/PL.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	146
+default	counter-control/PT.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	114
+default	counter-control/RO.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	196
+default	counter-control/SE.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	16
+default	counter-control/SI.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	106
+default	counter-control/SK.xml	false	ERROR Number of signatures must be equal to 1 (currently : 2)	301
+default	hybrid/eu-lotl.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	0
+default	hybrid/AT.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	102
+default	hybrid/BE.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	145
+default	hybrid/BG.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	113
+default	hybrid/CZ.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	550
+default	hybrid/DE.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	980
+default	hybrid/DK.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	16
+default	hybrid/EE.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	67
+default	hybrid/EL.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	133
+default	hybrid/ES.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	483
+default	hybrid/FI.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	20
+default	hybrid/FR.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	375
+default	hybrid/HR.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	46
+default	hybrid/HU.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	372
+default	hybrid/IE.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	16
+default	hybrid/IS.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	10
+default	hybrid/IT.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	555
+default	hybrid/LI.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	10
+default	hybrid/LT.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	88
+default	hybrid/LU.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	32
+default	hybrid/LV.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	43
+default	hybrid/MT.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	12
+default	hybrid/NL.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	110
+default	hybrid/NO.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	54
+default	hybrid/PL.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	146
+default	hybrid/PT.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	114
+default	hybrid/RO.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	196
+default	hybrid/SE.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	16
+default	hybrid/SI.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	106
+default	hybrid/SK.xml	false	ERROR Unable to initialize Santuario XMLSignature. Reason : The requested algorithm http://www.w3.org/2026/08/xmldsig-more#ml-dsa-65 does not exist.	301
+default	stripped/eu-lotl.xml	true	TOTAL_PASSED null	0
+default	stripped/AT.xml	true	TOTAL_PASSED null	102
+default	stripped/BE.xml	true	TOTAL_PASSED null	145
+default	stripped/BG.xml	true	TOTAL_PASSED null	113
+default	stripped/CZ.xml	true	TOTAL_PASSED null	550
+default	stripped/DE.xml	true	TOTAL_PASSED null	980
+default	stripped/DK.xml	true	TOTAL_PASSED null	16
+default	stripped/EE.xml	true	TOTAL_PASSED null	67
+default	stripped/EL.xml	true	TOTAL_PASSED null	133
+default	stripped/ES.xml	true	TOTAL_PASSED null	483
+default	stripped/FI.xml	true	TOTAL_PASSED null	20
+default	stripped/FR.xml	true	TOTAL_PASSED null	375
+default	stripped/HR.xml	true	TOTAL_PASSED null	46
+default	stripped/HU.xml	true	TOTAL_PASSED null	372
+default	stripped/IE.xml	true	TOTAL_PASSED null	16
+default	stripped/IS.xml	true	TOTAL_PASSED null	10
+default	stripped/IT.xml	true	TOTAL_PASSED null	555
+default	stripped/LI.xml	true	TOTAL_PASSED null	10
+default	stripped/LT.xml	true	TOTAL_PASSED null	88
+default	stripped/LU.xml	true	TOTAL_PASSED null	32
+default	stripped/LV.xml	true	TOTAL_PASSED null	43
+default	stripped/MT.xml	true	TOTAL_PASSED null	12
+default	stripped/NL.xml	true	TOTAL_PASSED null	110
+default	stripped/NO.xml	true	TOTAL_PASSED null	54
+default	stripped/PL.xml	true	TOTAL_PASSED null	146
+default	stripped/PT.xml	true	TOTAL_PASSED null	114
+default	stripped/RO.xml	true	TOTAL_PASSED null	196
+default	stripped/SE.xml	true	TOTAL_PASSED null	16
+default	stripped/SI.xml	true	TOTAL_PASSED null	106
+default	stripped/SK.xml	true	TOTAL_PASSED null	301
+default	tampered/eu-lotl.xml	false	TOTAL_FAILED HASH_FAILURE	0
+default	tampered/AT.xml	false	TOTAL_FAILED HASH_FAILURE	102
+default	tampered/BE.xml	false	TOTAL_FAILED HASH_FAILURE	145
+default	tampered/BG.xml	false	TOTAL_FAILED HASH_FAILURE	113
+default	tampered/CZ.xml	false	TOTAL_FAILED HASH_FAILURE	550
+default	tampered/DE.xml	false	TOTAL_FAILED HASH_FAILURE	980
+default	tampered/DK.xml	false	TOTAL_FAILED HASH_FAILURE	16
+default	tampered/EE.xml	false	TOTAL_FAILED HASH_FAILURE	67
+default	tampered/EL.xml	false	TOTAL_FAILED HASH_FAILURE	133
+default	tampered/ES.xml	false	TOTAL_FAILED HASH_FAILURE	483
+default	tampered/FI.xml	false	TOTAL_FAILED HASH_FAILURE	20
+default	tampered/FR.xml	false	TOTAL_FAILED HASH_FAILURE	375
+default	tampered/HR.xml	false	TOTAL_FAILED HASH_FAILURE	46
+default	tampered/HU.xml	false	TOTAL_FAILED HASH_FAILURE	372
+default	tampered/IE.xml	false	TOTAL_FAILED HASH_FAILURE	16
+default	tampered/IS.xml	false	TOTAL_FAILED HASH_FAILURE	10
+default	tampered/IT.xml	false	TOTAL_FAILED HASH_FAILURE	555
+default	tampered/LI.xml	false	TOTAL_FAILED HASH_FAILURE	10
+default	tampered/LT.xml	false	TOTAL_FAILED HASH_FAILURE	88
+default	tampered/LU.xml	false	TOTAL_FAILED HASH_FAILURE	32
+default	tampered/LV.xml	false	TOTAL_FAILED HASH_FAILURE	43
+default	tampered/MT.xml	false	TOTAL_FAILED HASH_FAILURE	12
+default	tampered/NL.xml	false	TOTAL_FAILED HASH_FAILURE	110
+default	tampered/NO.xml	false	TOTAL_FAILED HASH_FAILURE	54
+default	tampered/PL.xml	false	TOTAL_FAILED HASH_FAILURE	146
+default	tampered/PT.xml	false	TOTAL_FAILED HASH_FAILURE	114
+default	tampered/RO.xml	false	TOTAL_FAILED HASH_FAILURE	196
+default	tampered/SE.xml	false	TOTAL_FAILED HASH_FAILURE	16
+default	tampered/SI.xml	false	TOTAL_FAILED HASH_FAILURE	106
+default	tampered/SK.xml	false	TOTAL_FAILED HASH_FAILURE	301

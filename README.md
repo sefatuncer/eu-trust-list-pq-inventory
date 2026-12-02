@@ -17,7 +17,7 @@ The tool downloads the EU list of trusted lists (LOTL) and every XML trusted lis
 | `inventory/project_renewals.py` | Projects the classical renewals of the anchors and the national list signers if they keep their present validity periods |
 | `inventory/verify_signatures.py` | Verifies the XML signature of the LOTL and of every national list against the certificates that the LOTL names for it |
 | `inventory/add_manual_copy.py` | Adds a list that another client retrieved to a snapshot and records it in the manifest |
-| `experiment/` | Post-quantum signing experiment: re-signs the lists with test keys and checks them with four verifiers (see below) |
+| `experiment/` | Post-quantum signing experiment: re-signs the lists with test keys and checks them with three verifiers, xmlsec1 in two builds, and with the trusted-list job of DSS (see below) |
 | `data/tl-2026-12-02/` | Snapshot of 2 December 2026: the LOTL, 30 XML lists (29 national lists and the UK list) and `manifest.json` |
 | `results/` | Outputs of the commands below for this snapshot. `results/pq-signing-2026-12-02/` holds the outputs of the experiment |
 
@@ -31,6 +31,8 @@ All dates are in UTC. The snapshot date T comes from the folder name, and validi
 - "After 2030" means notAfter later than 2030-12-31T23:59:59Z, and likewise for 2035.
 - For the charts and per-type counts, a certificate listed by several services is assigned to CA/QC if any granted CA/QC service lists it, otherwise to TSA/QTST, otherwise to "other".
 - National counts leave out the UK list, which the LOTL still points to but which lists no granted service.
+- Counted per occurrence instead, the granted services list 1,899 valid certificates, and counted per distinct public key 1,710 (`results/summary-2026-12-02.txt`, `results/key-counts-2026-12-02.json`), against 1,757 unique certificates. Inventories of the same lists can differ through these rules alone.
+- List signers are the certificates that signed the retrieved lists. The LOTL names two to eight certificates for each of these lists, any of which may sign it: 99 in all, 73 valid at T and 10 after 2030, all of the latter for EL, IT, LT and SK, the four lists whose current signer is valid after 2030 (`results/list-counts-2026-12-02.txt`, block 2).
 
 A trusted list anchors trust in the public key and name of a service rather than in the validity period of its certificate. Expiry dates are therefore a proxy for how long a key remains relevant.
 
@@ -84,7 +86,7 @@ A new snapshot is taken with `python -I inventory/inventory.py fetch data/tl-YYY
 
 ## Post-quantum signing experiment
 
-The experiment asks how today's verifiers treat a trusted list that carries an ML-DSA signature. The private keys of the scheme operators are not available, so `experiment/resign_lists.py` replaces the enveloped XAdES signature of the LOTL and of the 29 national lists with test signatures and leaves the content of the lists unchanged. The test certificates are self-signed and every verifier trusts them directly, as a relying party trusts the signer certificates that the LOTL names. Each list is written in seven variants.
+The experiment asks how today's verifiers treat a trusted list that carries an ML-DSA signature. The private keys of the scheme operators are not available, so `experiment/resign_lists.py` replaces the enveloped XAdES signature of the LOTL and of the 29 national lists with test signatures and leaves the content of the lists unchanged. The test certificates are self-signed and every verifier trusts them directly, as a relying party trusts the signer certificates that the LOTL names. Their subject names do not follow the naming rule of TS 119 612 clause 5.7.1, which none of the verifiers checks. Each list is written in eight variants.
 
 | Variant | Signature |
 |---|---|
@@ -95,21 +97,28 @@ The experiment asks how today's verifiers treat a trusted list that carries an M
 | `hybrid-xmlsec-uri` | the same with the xmlsec1 URI |
 | `counter-control` | the classical signature with an ECDSA P-256 countersignature |
 | `stripped` | the hybrid with the countersignature removed |
+| `tampered` | the classical variant with its sequence number changed after signing, a negative control |
 
-Two compact JAdES signatures over a small JSON payload, ES256 and ML-DSA-65 (RFC 9964), test the JSON side.
+Two compact JAdES signatures over a small JSON payload, ES256 and ML-DSA-65 (RFC 9964), test the JSON side. `verify_signxml.py` checks both independently with the cryptography package.
 
-The verifiers are signxml 5.3.1 (Python), xmlsec1 1.3.13 against OpenSSL 3.5.9 in its default build and with `--enable-ml-dsa`, and DSS 6.5.1 (Java 21, Santuario 3.0.6, Bouncy Castle 1.86) with its default validation policy. `experiment/Dockerfile` builds xmlsec1 from the release tarball, whose SHA-256 it pins, and DSS from Maven Central. The containers run without network access. Each cell counts the lists, out of 30, whose signature the verifier accepts (`results/pq-signing-2026-12-02/summary.txt`).
+The verifiers are signxml 5.3.1 (Python), xmlsec1 1.3.13 against OpenSSL 3.5.9 in its default build and with `--enable-ml-dsa`, and DSS 6.5.1 (Java 21, Santuario 3.0.6, Bouncy Castle 1.86) with its default validation policy. signxml and xmlsec1 are libraries for XML signatures. They verify the signature that they are pointed to and ignore the unsigned XAdES properties, where a countersignature lies, by design. DSS validates every signature that it finds. `ValidateTLJob` also loads the lists through `TLValidationJob`, the component of DSS that builds a trust store from trusted lists, once with its default synchronization strategy and once with `ExpirationAndSignatureCheckStrategy`, which keeps only lists whose signature is valid. `experiment/Dockerfile` builds xmlsec1 from the release tarball, whose SHA-256 it pins, and DSS from Maven Central. The containers run without network access. Each cell counts the lists, out of 30, whose signature the verifier accepts (`results/pq-signing-2026-12-02/summary.txt`).
 
-| Verifier | classical | pq | pq-xmlsec-uri | hybrid | hybrid-xmlsec-uri | counter-control | stripped |
-|---|---|---|---|---|---|---|---|
-| signxml 5.3.1 | 30 | 0 | 0 | 30 | 30 | 30 | 30 |
-| xmlsec1 1.3.13, default | 30 | 0 | 0 | 30 (countersignature 0) | 30 (countersignature 0) | 30 (30) | 30 |
-| xmlsec1 1.3.13, `--enable-ml-dsa` | 30 | 0 | 30 | 30 (countersignature 0) | 30 (countersignature 30) | 30 (30) | 30 |
-| DSS 6.5.1 | 30 | 0 | 0 | 0 | 0 | 30 (30) | 30 |
+| Verifier | classical | pq | pq-xmlsec-uri | hybrid | hybrid-xmlsec-uri | counter-control | stripped | tampered |
+|---|---|---|---|---|---|---|---|---|
+| signxml 5.3.1 | 30 | 0 | 0 | 30 | 30 | 30 | 30 | 0 |
+| xmlsec1 1.3.13, default | 30 | 0 | 0 | 30 (countersignature 0) | 30 (countersignature 0) | 30 (30) | 30 | 0 |
+| xmlsec1 1.3.13, `--enable-ml-dsa` | 30 | 0 | 30 | 30 (countersignature 0) | 30 (countersignature 30) | 30 (30) | 30 | 0 |
+| DSS 6.5.1 | 30 | 0 | 0 | 0 | 0 | 30 (30) | 30 | 0 |
+| DSS 6.5.1 `TLValidationJob`, signature valid | 30 | | | 0 | | 0 | 30 | 0 |
+| the same, national lists loaded with the default strategy (of 29) | 29 | | | 29 | | 29 | 29 | 29 |
+| the same, national lists loaded with `ExpirationAndSignatureCheckStrategy` (of 29) | 29 | | | 0 | | 0 | 29 | 0 |
 
 - signxml reports an unrecognized signature method for both ML-DSA URIs. xmlsec1 1.3.13 implements ML-DSA only in its experimental build and only under its own URI. Under that URI it verifies all ML-DSA signatures and countersignatures, which cross-checks the construction.
 - DSS stops with an error for every list that contains an ML-DSA signature (`The requested algorithm ... does not exist`), including the hybrid lists, whose classical signature it accepts when the countersignature is classical (`counter-control`). It also fails to load the ML-DSA test certificate, which Bouncy Castle and the JDK parse. It reports the ML-DSA JAdES signature as INDETERMINATE, NO_SIGNING_CERTIFICATE_FOUND, and the ES256 one as TOTAL_PASSED.
 - signxml and xmlsec1 verify the first signature in the document and do not look at the countersignature unless asked to, so removing it (`stripped`) changes nothing for them.
+- `TLValidationJob` accepts only lists with exactly one signature (`TLValidatorTask`) and so rejects every countersigned list, `Number of signatures must be equal to 1 (currently : 2)` for `counter-control` and the algorithm error for `hybrid`. With its default strategy it still loads the services of every list, including the `tampered` ones. With `ExpirationAndSignatureCheckStrategy` it drops the lists whose signature fails. The LOTL is loaded without following its pointers, and its own signature behaves like those of the national lists.
+- Every verifier rejects all 30 `tampered` lists. The cryptography package verifies both JAdES signatures, so DSS fails on the ML-DSA one for lack of support, not because of the token.
+- xmlsec1 1.3.13 is the latest release (26 October 2026). Its development branch adopted the URIs of the draft on 29 October 2026 (commit 74e9c1d), so a later release may verify the `pq` variant.
 - All variants are valid against the schema of ETSI TS 119 612 V2.4.1 with the XAdES schema loaded. A second `ds:Signature` element, as two parallel signatures would need, is not, because the schema admits one signature per list. An undeclared element inside the countersignature is reported as an error, which shows that the XAdES content is validated.
 - An ML-DSA-65 signature makes a list 11,149 bytes larger than an ECDSA P-256 one. The hybrid adds 13,754 bytes, between 0.21% and 20.69% of a list.
 
@@ -121,7 +130,8 @@ python -I experiment/check_schema.py $S $O data/tl-2026-12-02 > $O/schema.txt
 docker build -t pqtl-verifiers experiment
 docker run --rm --network none -v "$O:/work:ro" -v "$PWD/experiment:/exp:ro" pqtl-verifiers sh /exp/run_xmlsec.sh /work > $O/xmlsec-default.txt
 docker run --rm --network none -v "$O:/work:ro" -v "$PWD/experiment:/exp:ro" pqtl-verifiers sh -c "LD_LIBRARY_PATH=/opt/xmlsec1-ml-dsa/lib sh /exp/run_xmlsec.sh /work /opt/xmlsec1-ml-dsa/bin/xmlsec1" > $O/xmlsec-ml-dsa.txt
-docker run --rm --network none -v "$O:/work:ro" pqtl-verifiers sh -c 'cd /work && java -cp "/opt/dss/target/classes:/opt/dss/target/lib/*" ValidateLists /work/certs classical/*.xml pq/*.xml pq-xmlsec-uri/*.xml hybrid/*.xml hybrid-xmlsec-uri/*.xml counter-control/*.xml stripped/*.xml jades/*.jws' > $O/dss.txt
+docker run --rm --network none -v "$O:/work:ro" pqtl-verifiers sh -c 'cd /work && java -cp "/opt/dss/target/classes:/opt/dss/target/lib/*" ValidateLists /work/certs classical/*.xml pq/*.xml pq-xmlsec-uri/*.xml hybrid/*.xml hybrid-xmlsec-uri/*.xml counter-control/*.xml stripped/*.xml tampered/*.xml jades/*.jws' > $O/dss.txt
+for st in default strict; do docker run --rm --network none -v "$O:/work:ro" pqtl-verifiers sh -c "cd /work && java -cp '/opt/dss/target/classes:/opt/dss/target/lib/*' ValidateTLJob /work/certs/ecdsa-p256.pem $st classical counter-control hybrid stripped tampered" > $O/dss-tl-$st.txt; done
 python -I experiment/summarize.py $O
 ```
 

@@ -7,7 +7,7 @@ O=$1
 X=${2:-xmlsec1}
 IDS="--id-attr:Id http://www.w3.org/2000/09/xmldsig#:Signature --id-attr:Id http://www.w3.org/2000/09/xmldsig#:SignatureValue --id-attr:Id http://uri.etsi.org/01903/v1.3.2#:SignedProperties"
 $X --version
-for v in classical pq pq-xmlsec-uri hybrid hybrid-xmlsec-uri counter-control stripped; do
+for v in classical pq pq-xmlsec-uri hybrid hybrid-xmlsec-uri counter-control stripped tampered; do
   case "$v" in pq*) c=ml-dsa-65 ;; *) c=ecdsa-p256 ;; esac
   for f in "$O/$v"/*.xml; do
     msg=$($X --verify $IDS --node-id sig --trusted-pem "$O/certs/$c.pem" "$f" 2>&1); rc=$?

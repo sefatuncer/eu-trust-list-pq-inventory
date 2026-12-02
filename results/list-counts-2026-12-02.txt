@@ -465,6 +465,19 @@
  },
  "national_pointer_signers_valid": 75,
  "national_pointer_signers_after_2030": 10,
+ "retrieved_lists_named_signers": 99,
+ "retrieved_lists_named_signers_valid": 73,
+ "retrieved_lists_named_signers_after_2030": 10,
+ "retrieved_lists_named_signers_per_list_min_max": [
+  2,
+  8
+ ],
+ "retrieved_lists_with_a_named_signer_after_2030": [
+  "EL",
+  "IT",
+  "LT",
+  "SK"
+ ],
  "uk_services_granted": 0
 }
 {

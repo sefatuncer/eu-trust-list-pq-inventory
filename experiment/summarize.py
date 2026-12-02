@@ -3,15 +3,17 @@
 Usage: python -I experiment/summarize.py <results dir>
 
 The results dir holds sizes.csv and the outputs of verify_signxml.py (signxml.txt), check_schema.py (schema.txt),
-run_xmlsec.sh with the default and the experimental xmlsec1 build (xmlsec-default.txt, xmlsec-ml-dsa.txt) and
-ValidateLists (dss.txt). Each cell counts the lists, out of 30, for which the check succeeded.
+run_xmlsec.sh with the default and the experimental xmlsec1 build (xmlsec-default.txt, xmlsec-ml-dsa.txt),
+ValidateLists (dss.txt) and ValidateTLJob with the default and the strict synchronization strategy (dss-tl-default.txt,
+dss-tl-strict.txt). Each cell counts the lists, out of 30, for which the check succeeded.
 """
 import collections
 import csv
 import pathlib
 import sys
 
-VARIANTS = ["classical", "pq", "pq-xmlsec-uri", "hybrid", "hybrid-xmlsec-uri", "counter-control", "stripped"]
+VARIANTS = ["classical", "pq", "pq-xmlsec-uri", "hybrid", "hybrid-xmlsec-uri", "counter-control", "stripped",
+            "tampered"]
 
 
 def lines(path):
@@ -66,6 +68,24 @@ def main():
     for (verifier, variant), reasons in sorted(notes.items()):
         for reason in sorted(reasons):
             print(f"  {verifier}, {variant}: {reason}")
+    print()
+    print("DSS 6.5.1 trusted-list job (TLValidationJob), lists out of 30 with a valid signature, and national lists\n"
+          "out of 29 whose service certificates reached the trust store:")
+    for strategy in ("default", "strict"):
+        valid, loaded, reasons = collections.Counter(), collections.Counter(), collections.defaultdict(set)
+        for f in lines(r / f"dss-tl-{strategy}.txt"):
+            variant, name = f[1].split("/")
+            valid[variant] += f[2] == "true"
+            loaded[variant] += name != "eu-lotl.xml" and int(f[4]) > 0
+            reasons[variant].add(f[3][:110])
+        for variant in valid:
+            print(f"  {strategy}, {variant}: signature valid {valid[variant]}, services loaded {loaded[variant]}, "
+                  f"{'; '.join(sorted(reasons[variant]))}")
+    print()
+    print("JAdES, cross-check with the cryptography package:")
+    for f in lines(r / "signxml.txt"):
+        if f[0] == "jws":
+            print("  " + " ".join(f[1:]))
     print()
     print("JAdES (DSS 6.5.1):")
     for f in lines(r / "dss.txt"):

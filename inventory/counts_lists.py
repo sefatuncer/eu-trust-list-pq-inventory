@@ -63,6 +63,14 @@ o2["national_pointer_signers"] = len(un)
 o2["national_pointer_signer_families"] = dict(collections.Counter(c["key"].split("-")[0] for c in un.values()))
 o2["national_pointer_signers_valid"] = sum(1 for c in un.values() if dt.datetime.fromisoformat(c["not_before"]) <= T <= dt.datetime.fromisoformat(c["not_after"]))
 o2["national_pointer_signers_after_2030"] = sum(1 for c in un.values() if dt.datetime.fromisoformat(c["not_after"]) > Y2030)
+# the certificates that the LOTL names for each retrieved national list, any of which may sign it (TS 119 612, 5.3.13)
+ptr_ret = [p for p in ptr_nat if p["territory"] in nat]
+un_ret = {c["sha256"]: c for p in ptr_ret for c in p["signers"]}
+o2["retrieved_lists_named_signers"] = len(un_ret)
+o2["retrieved_lists_named_signers_valid"] = sum(1 for c in un_ret.values() if dt.datetime.fromisoformat(c["not_before"]) <= T <= dt.datetime.fromisoformat(c["not_after"]))
+o2["retrieved_lists_named_signers_after_2030"] = sum(1 for c in un_ret.values() if dt.datetime.fromisoformat(c["not_after"]) > Y2030)
+o2["retrieved_lists_named_signers_per_list_min_max"] = [min(len(p["signers"]) for p in ptr_ret), max(len(p["signers"]) for p in ptr_ret)]
+o2["retrieved_lists_with_a_named_signer_after_2030"] = sorted(p["territory"] for p in ptr_ret if any(dt.datetime.fromisoformat(c["not_after"]) > Y2030 for c in p["signers"]))
 o2["uk_services_granted"] = sum(1 for s in svc if s["territory"] == "UK" and s["status"] == "granted")
 print(json.dumps(o2, indent=1))
 

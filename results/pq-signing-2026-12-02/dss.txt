@@ -1,4 +1,3 @@
-openjdk version "21.0.13.1" 2026-11-17
 trusted	ecdsa-p256.pem	loaded
 trusted	ml-dsa-65.pem	ERROR DSSException: Unable to load CertificateFactory for the given File. All security providers have failed. More detail in debug mode.
 trusted	ml-dsa-65.pem	BC parses it, signature algorithm ML-DSA-65
@@ -243,5 +242,35 @@ stripped/SE.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null
 stripped/SI.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
 stripped/SK.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
 stripped/eu-lotl.xml	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
+tampered/AT.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/BE.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/BG.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/CZ.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/DE.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/DK.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/EE.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/EL.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/ES.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/FI.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/FR.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/HR.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/HU.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/IE.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/IS.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/IT.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/LI.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/LT.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/LU.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/LV.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/MT.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/NL.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/NO.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/PL.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/PT.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/RO.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/SE.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/SI.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/SK.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
+tampered/eu-lotl.xml	main	ECDSA_SHA256	intact=false	valid=false	TOTAL_FAILED	HASH_FAILURE	The reference data object is not intact!
 jades/es256.jws	main	ECDSA_SHA256	intact=true	valid=true	TOTAL_PASSED	null	
 jades/ml-dsa-65.jws	main	null	intact=false	valid=false	INDETERMINATE	NO_SIGNING_CERTIFICATE_FOUND	There is no candidate for the signing certificate! | The reference data object is not intact! | The algorithm ? is not authorised for signature creation! | The digest algorithm has been not identified for jws signing input!
