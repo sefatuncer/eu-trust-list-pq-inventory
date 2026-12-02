@@ -43,6 +43,7 @@ A trusted list anchors trust in the public key and name of a service rather than
   - No TLS record exists for this copy. The TLS certificate of the server is recorded with the refused request.
   - Its XML signature verifies against the signer certificates that the LOTL names for Estonia (`verify_signatures.py`).
 - `manifest.json` lists every download with its HTTP status, size, SHA-256, redirects and TLS server certificate.
+- `inventory.py` falls back to an unverified TLS connection only if certificate verification fails, and it reports such downloads under `tls_unverified`. No download of this snapshot used it (`tls_unverified` is empty in `results/summary-2026-12-02.txt`). Independently of the transport, the XML signature of every list verifies against the certificates that the LOTL names for it (`verify_signatures.py`).
 
 The XML files are the lists as published by the European Commission and the Member States. They are included only so that the counts can be reproduced, and they remain subject to the terms of their publishers.
 
