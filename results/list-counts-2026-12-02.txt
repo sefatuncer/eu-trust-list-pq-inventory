@@ -1,0 +1,532 @@
+{
+ "national_xml_pointers": 31,
+ "national_pointer_signers_unique": 107,
+ "national_pointer_signer_keys": {
+  "RSA-2048": 49,
+  "RSA-3072": 22,
+  "RSA-4096": 29,
+  "EC-secp256r1": 6,
+  "EC-secp384r1": 1
+ },
+ "national_pointer_signers_valid": 81,
+ "national_pointer_signers_after_2030": 10,
+ "all_pointer_signers_unique": 107,
+ "all_pointers": 43,
+ "list_signers": {
+  "AT": {
+   "key": "RSA-3072",
+   "sig": "rsa-sha512",
+   "not_after": "2029-10-11",
+   "interval": 183.04
+  },
+  "BE": {
+   "key": "RSA-4096",
+   "sig": "rsa-sha512",
+   "not_after": "2027-07-23",
+   "interval": 182.0
+  },
+  "BG": {
+   "key": "RSA-3072",
+   "sig": "rsa-sha512",
+   "not_after": "2028-11-23",
+   "interval": 180.96
+  },
+  "CZ": {
+   "key": "RSA-2048",
+   "sig": "rsa-sha512",
+   "not_after": "2029-01-15",
+   "interval": 178.96
+  },
+  "DE": {
+   "key": "RSA-4096",
+   "sig": "sha256-rsa-MGF1",
+   "not_after": "2027-04-29",
+   "interval": 180.96
+  },
+  "DK": {
+   "key": "RSA-3072",
+   "sig": "rsa-sha512",
+   "not_after": "2029-02-17",
+   "interval": 180.96
+  },
+  "EE": {
+   "key": "RSA-2048",
+   "sig": "rsa-sha512",
+   "not_after": "2028-07-24",
+   "interval": 180.96
+  },
+  "EL": {
+   "key": "EC-secp256r1",
+   "sig": "ecdsa-sha512",
+   "not_after": "2031-08-02",
+   "interval": 184.04
+  },
+  "ES": {
+   "key": "RSA-4096",
+   "sig": "rsa-sha512",
+   "not_after": "2028-10-29",
+   "interval": 175.96
+  },
+  "FI": {
+   "key": "RSA-4096",
+   "sig": "rsa-sha512",
+   "not_after": "2028-12-16",
+   "interval": 184.04
+  },
+  "FR": {
+   "key": "RSA-2048",
+   "sig": "rsa-sha512",
+   "not_after": "2027-10-08",
+   "interval": 180.96
+  },
+  "HR": {
+   "key": "RSA-2048",
+   "sig": "rsa-sha512",
+   "not_after": "2028-02-05",
+   "interval": 180.96
+  },
+  "HU": {
+   "key": "EC-secp256r1",
+   "sig": "ecdsa-sha256",
+   "not_after": "2029-01-29",
+   "interval": 179.12
+  },
+  "IE": {
+   "key": "RSA-2048",
+   "sig": "rsa-sha512",
+   "not_after": "2029-07-19",
+   "interval": 184.04
+  },
+  "IS": {
+   "key": "RSA-2048",
+   "sig": "rsa-sha256",
+   "not_after": "2029-07-21",
+   "interval": 181.04
+  },
+  "IT": {
+   "key": "RSA-2048",
+   "sig": "rsa-sha256",
+   "not_after": "2031-07-30",
+   "interval": 180.96
+  },
+  "LI": {
+   "key": "RSA-3072",
+   "sig": "rsa-sha512",
+   "not_after": "2028-11-28",
+   "interval": 183.04
+  },
+  "LT": {
+   "key": "RSA-4096",
+   "sig": "rsa-sha512",
+   "not_after": "2031-06-01",
+   "interval": 180.96
+  },
+  "LU": {
+   "key": "RSA-4096",
+   "sig": "rsa-sha512",
+   "not_after": "2029-10-20",
+   "interval": 180.96
+  },
+  "LV": {
+   "key": "RSA-2048",
+   "sig": "rsa-sha512",
+   "not_after": "2029-05-21",
+   "interval": 180.96
+  },
+  "MT": {
+   "key": "RSA-4096",
+   "sig": "rsa-sha512",
+   "not_after": "2030-04-04",
+   "interval": 182.0
+  },
+  "NL": {
+   "key": "RSA-4096",
+   "sig": "rsa-sha512",
+   "not_after": "2028-04-01",
+   "interval": 180.96
+  },
+  "NO": {
+   "key": "RSA-2048",
+   "sig": "rsa-sha512",
+   "not_after": "2029-08-19",
+   "interval": 180.96
+  },
+  "PL": {
+   "key": "RSA-4096",
+   "sig": "rsa-sha512",
+   "not_after": "2029-12-15",
+   "interval": 89.04
+  },
+  "PT": {
+   "key": "RSA-3072",
+   "sig": "rsa-sha512",
+   "not_after": "2027-07-22",
+   "interval": 181.96
+  },
+  "RO": {
+   "key": "RSA-2048",
+   "sig": "rsa-sha512",
+   "not_after": "2028-08-23",
+   "interval": 181.0
+  },
+  "SE": {
+   "key": "RSA-2048",
+   "sig": "rsa-sha512",
+   "not_after": "2028-06-02",
+   "interval": 182.0
+  },
+  "SI": {
+   "key": "EC-secp256r1",
+   "sig": "ecdsa-sha512",
+   "not_after": "2029-01-27",
+   "interval": 184.04
+  },
+  "SK": {
+   "key": "RSA-3072",
+   "sig": "rsa-sha512",
+   "not_after": "2033-06-30",
+   "interval": 158.0
+  },
+  "UK": {
+   "key": "RSA-4096",
+   "sig": "rsa-sha512",
+   "not_after": "2027-11-17",
+   "interval": null
+  }
+ },
+ "list_signers_after_2030": [
+  "EL",
+  "IT",
+  "LT",
+  "SK"
+ ],
+ "list_signers_expire_before_2028": [
+  "BE",
+  "DE",
+  "FR",
+  "PT",
+  "UK"
+ ],
+ "list_versions": {
+  "6": 30
+ },
+ "tsps_with_granted": 275,
+ "tsps_all": 406,
+ "granted_services": 2463,
+ "tls_connections": 29,
+ "tls_hosts": [
+  "crc.bg",
+  "digst.dk",
+  "dp.trustedlist.fi",
+  "ec.europa.eu",
+  "eidas.agid.gov.it",
+  "eidas.gov.ie",
+  "gov.hr",
+  "messervices.cyber.gouv.fr",
+  "nkom.no",
+  "rrt.lt",
+  "tl.bundesnetzagentur.de",
+  "trusted-list.lu",
+  "trustedlist.adr.gov.ro",
+  "trustedlist.pts.se",
+  "trustlist.gov.lv",
+  "tsl.belgium.be",
+  "tsl.digital.gob.es",
+  "tsl.fjarskiptastofa.is",
+  "tsl.gov.cz",
+  "tsl.mca.org.mt",
+  "www.eett.gr",
+  "www.gns.gov.pt",
+  "www.llv.li",
+  "www.nccert.pl",
+  "www.nmhh.hu",
+  "www.rdi.nl",
+  "www.signatur.rtr.at",
+  "www.tl.gov.si"
+ ],
+ "tls_hosts_n": 28,
+ "tls_by_host": {
+  "ec.europa.eu": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-02-15"
+  },
+  "www.signatur.rtr.at": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-01-29"
+  },
+  "tsl.belgium.be": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-02-06"
+  },
+  "crc.bg": {
+   "key": "RSA-4096",
+   "version": "TLSv1.2",
+   "not_after": "2027-04-08"
+  },
+  "tsl.gov.cz": {
+   "key": "RSA-4096",
+   "version": "TLSv1.3",
+   "not_after": "2027-01-26"
+  },
+  "tl.bundesnetzagentur.de": {
+   "key": "RSA-4096",
+   "version": "TLSv1.3",
+   "not_after": "2027-01-27"
+  },
+  "digst.dk": {
+   "key": "RSA-4096",
+   "version": "TLSv1.3",
+   "not_after": "2027-03-05"
+  },
+  "www.eett.gr": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-01-28"
+  },
+  "tsl.digital.gob.es": {
+   "key": "RSA-2048",
+   "version": "TLSv1.2",
+   "not_after": "2027-03-08"
+  },
+  "dp.trustedlist.fi": {
+   "key": "RSA-4096",
+   "version": "TLSv1.3",
+   "not_after": "2027-04-23"
+  },
+  "messervices.cyber.gouv.fr": {
+   "key": "RSA-4096",
+   "version": "TLSv1.3",
+   "not_after": "2027-03-20"
+  },
+  "gov.hr": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-02-21"
+  },
+  "www.nmhh.hu": {
+   "key": "EC-secp256r1",
+   "version": "TLSv1.3",
+   "not_after": "2027-03-25"
+  },
+  "eidas.gov.ie": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-06-03"
+  },
+  "tsl.fjarskiptastofa.is": {
+   "key": "RSA-4096",
+   "version": "TLSv1.3",
+   "not_after": "2027-02-27"
+  },
+  "eidas.agid.gov.it": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-06-09"
+  },
+  "www.llv.li": {
+   "key": "EC-secp256r1",
+   "version": "TLSv1.3",
+   "not_after": "2027-01-27"
+  },
+  "rrt.lt": {
+   "key": "EC-secp256r1",
+   "version": "TLSv1.3",
+   "not_after": "2027-02-15"
+  },
+  "trusted-list.lu": {
+   "key": "EC-secp256r1",
+   "version": "TLSv1.3",
+   "not_after": "2027-02-15"
+  },
+  "trustlist.gov.lv": {
+   "key": "RSA-4096",
+   "version": "TLSv1.3",
+   "not_after": "2027-01-18"
+  },
+  "tsl.mca.org.mt": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-05-12"
+  },
+  "www.rdi.nl": {
+   "key": "EC-secp256r1",
+   "version": "TLSv1.3",
+   "not_after": "2027-04-02"
+  },
+  "nkom.no": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-02-10"
+  },
+  "www.nccert.pl": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-05-10"
+  },
+  "www.gns.gov.pt": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-01-28"
+  },
+  "trustedlist.adr.gov.ro": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-03-10"
+  },
+  "trustedlist.pts.se": {
+   "key": "RSA-4096",
+   "version": "TLSv1.3",
+   "not_after": "2027-02-01"
+  },
+  "www.tl.gov.si": {
+   "key": "RSA-2048",
+   "version": "TLSv1.3",
+   "not_after": "2027-05-22"
+  }
+ },
+ "tls_host_keys": {
+  "RSA-2048": 14,
+  "RSA-4096": 9,
+  "EC-secp256r1": 5
+ },
+ "tls_host_versions": {
+  "TLSv1.3": 26,
+  "TLSv1.2": 2
+ },
+ "plain_http": [
+  "http://tl.nbu.gov.sk/kca/tsl/tsl.xml"
+ ],
+ "no_tls_record": [
+  "EE.xml"
+ ]
+}
+{
+ "national_lists_retrieved": 29,
+ "national_sig_methods": {
+  "rsa-sha512": 23,
+  "sha256-rsa-MGF1": 1,
+  "ecdsa-sha512": 2,
+  "ecdsa-sha256": 1,
+  "rsa-sha256": 2
+ },
+ "national_signer_keys": {
+  "RSA-3072": 6,
+  "RSA-4096": 9,
+  "RSA-2048": 11,
+  "EC-secp256r1": 3
+ },
+ "national_signer_expiry_years": {
+  "2027": 4,
+  "2028": 9,
+  "2029": 11,
+  "2030": 1,
+  "2031": 3,
+  "2033": 1
+ },
+ "national_pointers_incl_unretrieved": [
+  "AT",
+  "BE",
+  "BG",
+  "CY",
+  "CZ",
+  "DE",
+  "DK",
+  "EE",
+  "EL",
+  "ES",
+  "FI",
+  "FR",
+  "HR",
+  "HU",
+  "IE",
+  "IS",
+  "IT",
+  "LI",
+  "LT",
+  "LU",
+  "LV",
+  "MT",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "SE",
+  "SI",
+  "SK"
+ ],
+ "national_pointer_signers": 101,
+ "national_pointer_signer_families": {
+  "RSA": 94,
+  "EC": 7
+ },
+ "national_pointer_signers_valid": 75,
+ "national_pointer_signers_after_2030": 10,
+ "uk_services_granted": 0
+}
+{
+ "national_services": 5048,
+ "national_tsps": 390,
+ "national_granted": 2463,
+ "national_tsps_with_granted": 275,
+ "national_status": {
+  "withdrawn": 2008,
+  "granted": 2463,
+  "deprecatedatnationallevel": 190,
+  "recognisedatnationallevel": 387
+ },
+ "national_downloads": 29,
+ "national_https_with_tls_record": 27,
+ "national_tls_keys": {
+  "RSA-2048": 13,
+  "RSA-4096": 9,
+  "EC-secp256r1": 5
+ },
+ "national_tls_versions": {
+  "TLSv1.3": 25,
+  "TLSv1.2": 2
+ },
+ "national_tls_hosts": 27,
+ "lotl_tls": [
+  {
+   "host": "ec.europa.eu",
+   "verified": true,
+   "version": "TLSv1.3",
+   "cipher": "TLS_AES_128_GCM_SHA256",
+   "key": "RSA-2048",
+   "family": "RSA",
+   "sig": "RSA-SHA256",
+   "not_after": "2027-02-15T08:31:04+00:00",
+   "issuer_o": "GlobalSign nv-sa"
+  }
+ ],
+ "eaa": [
+  {
+   "territory": "HU",
+   "type": "EAA/Q",
+   "status": "granted",
+   "key": [
+    "EC-secp256r1"
+   ]
+  },
+  {
+   "territory": "PT",
+   "type": "EAA/Q",
+   "status": "granted",
+   "key": [
+    "EC-secp256r1"
+   ]
+  },
+  {
+   "territory": "SE",
+   "type": "EAA/Q",
+   "status": "granted",
+   "key": [
+    "RSA-4096"
+   ]
+  }
+ ]
+}

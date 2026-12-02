@@ -1,0 +1,38 @@
+{
+ "certs": 1757,
+ "keys": 1710,
+ "keys_in_several_certs": 28,
+ "keys_after_2030": 884,
+ "keys_after_2035": 469,
+ "issued_12m": {
+  "all": 208,
+  "after_2030": 142,
+  "after_2035": 56,
+  "ca": 46,
+  "ca_after_2030": 42,
+  "ca_after_2035": 37,
+  "latest_expiry_year": 2051
+ },
+ "issued_24m": {
+  "all": 484,
+  "after_2030": 322,
+  "after_2035": 119,
+  "ca": 142,
+  "ca_after_2030": 132,
+  "ca_after_2035": 85,
+  "latest_expiry_year": 2051
+ },
+ "granted_without_cert": {
+  "total": 62,
+  "by_type": {
+   "RemoteQSigCDManagement/Q": 34,
+   "RemoteQSealCDManagement/Q": 28
+  }
+ },
+ "growth_mldsa65_pct": 44.7,
+ "growth_mldsa87_pct": 58.9,
+ "median_list_mb_before_after65": [
+  0.69,
+  1.04
+ ]
+}

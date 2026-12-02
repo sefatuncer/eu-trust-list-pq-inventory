@@ -1,0 +1,1 @@
+{'lists_with_certs': 28, 'min': 14.9, 'median': 48.3, 'max': 102.0}

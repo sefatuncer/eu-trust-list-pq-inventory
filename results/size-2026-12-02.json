@@ -1,0 +1,203 @@
+{
+ "per_list": {
+  "AT": {
+   "bytes": 502447,
+   "added_bytes": 307248,
+   "certs": 39,
+   "growth_pct": 61.2
+  },
+  "BE": {
+   "bytes": 737670,
+   "added_bytes": 364680,
+   "certs": 45,
+   "growth_pct": 49.4
+  },
+  "BG": {
+   "bytes": 688451,
+   "added_bytes": 375460,
+   "certs": 46,
+   "growth_pct": 54.5
+  },
+  "CZ": {
+   "bytes": 2865422,
+   "added_bytes": 2921600,
+   "certs": 340,
+   "growth_pct": 102.0
+  },
+  "DE": {
+   "bytes": 6493564,
+   "added_bytes": 966896,
+   "certs": 122,
+   "growth_pct": 14.9
+  },
+  "DK": {
+   "bytes": 95638,
+   "added_bytes": 70364,
+   "certs": 9,
+   "growth_pct": 73.6
+  },
+  "EE": {
+   "bytes": 487800,
+   "added_bytes": 152220,
+   "certs": 19,
+   "growth_pct": 31.2
+  },
+  "EL": {
+   "bytes": 699955,
+   "added_bytes": 676104,
+   "certs": 82,
+   "growth_pct": 96.6
+  },
+  "ES": {
+   "bytes": 3610977,
+   "added_bytes": 2008188,
+   "certs": 242,
+   "growth_pct": 55.6
+  },
+  "FI": {
+   "bytes": 139398,
+   "added_bytes": 98896,
+   "certs": 12,
+   "growth_pct": 70.9
+  },
+  "FR": {
+   "bytes": 3081851,
+   "added_bytes": 1204768,
+   "certs": 148,
+   "growth_pct": 39.1
+  },
+  "HR": {
+   "bytes": 299082,
+   "added_bytes": 145912,
+   "certs": 18,
+   "growth_pct": 48.8
+  },
+  "HU": {
+   "bytes": 1466598,
+   "added_bytes": 825668,
+   "certs": 99,
+   "growth_pct": 56.3
+  },
+  "IE": {
+   "bytes": 115821,
+   "added_bytes": 89032,
+   "certs": 11,
+   "growth_pct": 76.9
+  },
+  "IS": {
+   "bytes": 69409,
+   "added_bytes": 56108,
+   "certs": 7,
+   "growth_pct": 80.8
+  },
+  "IT": {
+   "bytes": 3272413,
+   "added_bytes": 861984,
+   "certs": 108,
+   "growth_pct": 26.3
+  },
+  "LI": {
+   "bytes": 106885,
+   "added_bytes": 0,
+   "certs": 0,
+   "growth_pct": 0.0
+  },
+  "LT": {
+   "bytes": 695959,
+   "added_bytes": 184836,
+   "certs": 23,
+   "growth_pct": 26.6
+  },
+  "LU": {
+   "bytes": 246106,
+   "added_bytes": 103384,
+   "certs": 13,
+   "growth_pct": 42.0
+  },
+  "LV": {
+   "bytes": 317239,
+   "added_bytes": 95712,
+   "certs": 12,
+   "growth_pct": 30.2
+  },
+  "MT": {
+   "bytes": 104772,
+   "added_bytes": 48148,
+   "certs": 6,
+   "growth_pct": 46.0
+  },
+  "NL": {
+   "bytes": 965121,
+   "added_bytes": 340140,
+   "certs": 42,
+   "growth_pct": 35.2
+  },
+  "NO": {
+   "bytes": 361616,
+   "added_bytes": 117712,
+   "certs": 15,
+   "growth_pct": 32.6
+  },
+  "PL": {
+   "bytes": 1055347,
+   "added_bytes": 386964,
+   "certs": 49,
+   "growth_pct": 36.7
+  },
+  "PT": {
+   "bytes": 822331,
+   "added_bytes": 390236,
+   "certs": 47,
+   "growth_pct": 47.5
+  },
+  "RO": {
+   "bytes": 904782,
+   "added_bytes": 620668,
+   "certs": 78,
+   "growth_pct": 68.6
+  },
+  "SE": {
+   "bytes": 109601,
+   "added_bytes": 87712,
+   "certs": 11,
+   "growth_pct": 80.0
+  },
+  "SI": {
+   "bytes": 692628,
+   "added_bytes": 324704,
+   "certs": 41,
+   "growth_pct": 46.9
+  },
+  "SK": {
+   "bytes": 1213298,
+   "added_bytes": 580728,
+   "certs": 73,
+   "growth_pct": 47.9
+  }
+ },
+ "certs": 1757,
+ "total_bytes_now": 32222181,
+ "total_added_bytes": 14406072,
+ "total_growth_pct": 44.7,
+ "growth_pct_min_median_max": [
+  0.0,
+  47.9,
+  102.0
+ ],
+ "largest_lists": [
+  [
+   6493564,
+   "DE"
+  ],
+  [
+   3610977,
+   "ES"
+  ],
+  [
+   3272413,
+   "IT"
+  ]
+ ],
+ "spki_new": 1974,
+ "sig_new": 3314
+}
