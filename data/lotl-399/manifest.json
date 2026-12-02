@@ -1,0 +1,8 @@
+{
+ "retrieved": "2026-12-02T19:56:35+00:00",
+ "url": "https://ec.europa.eu/tools/lotl/eu-lotl.xml",
+ "http_status": 200,
+ "bytes": 495130,
+ "sha256": "4104941e4c26f04d66b1381ed27b9b24abb7617502e365cd321a44f8decc6663",
+ "note": "the LOTL version that followed the snapshot of 2 December 2026, retrieved later the same day"
+}

@@ -19,6 +19,8 @@ The tool downloads the EU list of trusted lists (LOTL) and every XML trusted lis
 | `inventory/add_manual_copy.py` | Adds a list that another client retrieved to a snapshot and records it in the manifest |
 | `experiment/` | Post-quantum signing experiment: re-signs the lists with test keys and checks them with three verifiers, xmlsec1 in two builds, and with the trusted-list job of DSS (see below) |
 | `data/tl-2026-12-02/` | Snapshot of 2 December 2026: the LOTL, 30 XML lists (29 national lists and the UK list) and `manifest.json` |
+| `data/lotl-399/` | The next version of the LOTL, retrieved later on 2 December 2026, with `manifest.json` |
+| `inventory/compare_lotl.py` | Signer certificates that two LOTL versions name for the retrieved national lists |
 | `results/` | Outputs of the commands below for this snapshot. `results/pq-signing-2026-12-02/` holds the outputs of the experiment |
 
 ## Counting rules
@@ -34,11 +36,12 @@ All dates are in UTC. The snapshot date T comes from the folder name, and validi
 - Counted per occurrence instead, the granted services list 1,899 valid certificates, and counted per distinct public key 1,710 (`results/summary-2026-12-02.txt`, `results/key-counts-2026-12-02.json`), against 1,757 unique certificates. Inventories of the same lists can differ through these rules alone.
 - List signers are the certificates that signed the retrieved lists. The LOTL names two to eight certificates for each of these lists, any of which may sign it: 99 in all, 73 valid at T and 10 after 2030, all of the latter for EL, IT, LT and SK, the four lists whose current signer is valid after 2030 (`results/list-counts-2026-12-02.txt`, block 2).
 
-A trusted list anchors trust in the public key and name of a service rather than in the validity period of its certificate. Expiry dates are therefore a proxy for how long a key remains relevant.
+Trust in a listed service rests on its public key and name, not on how long its certificate is valid (TS 119 612). Expiry dates are therefore a proxy for how long a key remains relevant.
 
 ## Snapshot of 2 December 2026
 
 - Downloaded on 2026-12-02 from 05:55 UTC. LOTL sequence number 398.
+- LOTL 399, issued 2026-12-01T15:50:51Z, was retrieved at 19:56 UTC the same day (`data/lotl-399/`). It adds one RSA-3072 signer certificate for Denmark and two ECDSA P-384 certificates for Estonia, valid until 2031 and 2032, and removes one for Lithuania. The certificates named for the 29 retrieved lists that stay valid after 2030 thus grow from 10 in four lists to 12 in five (`results/lotl-398-399.json`). All other counts use LOTL 398.
 - Cyprus: the server did not respond (timeout), so the snapshot has no list for Cyprus.
 - Estonia: the server returned 403 to the inventory script. The list was retrieved with a second HTTP client and added with the logic of `add_manual_copy.py`. The manifest records it as "bridge plain HTTP fetch".
   - The stored copy has LF line endings.
@@ -65,6 +68,7 @@ python -I inventory/counts_keys.py $D $R/inventory-2026-12-02.json > $R/key-coun
 python -I inventory/counts_rsa_dates.py $D > $R/rsa-dates-2026-12-02.txt
 python -I inventory/verify_signatures.py $D > $R/signatures-2026-12-02.txt
 python -I inventory/project_renewals.py $D > $R/renewals-2026-12-02.txt
+python -I inventory/compare_lotl.py $D data/lotl-399/eu-lotl.xml > $R/lotl-398-399.json
 mkdir -p figures
 python -I inventory/fig_validity.py $R/inventory-2026-12-02.json figures/fig-validity.pdf > $R/fig-validity-counts.json
 python -I inventory/fig_renewal.py $D $R/inventory-2026-12-02.json $R/summary-2026-12-02.txt $R/list-counts-2026-12-02.txt figures/fig-renewal.pdf > $R/fig-renewal-counts.json
@@ -116,7 +120,7 @@ The verifiers are signxml 5.3.1 (Python), xmlsec1 1.3.13 against OpenSSL 3.5.9 i
 - signxml reports an unrecognized signature method for both ML-DSA URIs. xmlsec1 1.3.13 implements ML-DSA only in its experimental build and only under its own URI. Under that URI it verifies all ML-DSA signatures and countersignatures, which cross-checks the construction.
 - DSS stops with an error for every list that contains an ML-DSA signature (`The requested algorithm ... does not exist`), including the hybrid lists, whose classical signature it accepts when the countersignature is classical (`counter-control`). It also fails to load the ML-DSA test certificate, which Bouncy Castle and the JDK parse. It reports the ML-DSA JAdES signature as INDETERMINATE, NO_SIGNING_CERTIFICATE_FOUND, and the ES256 one as TOTAL_PASSED.
 - signxml and xmlsec1 verify the first signature in the document and do not look at the countersignature unless asked to, so removing it (`stripped`) changes nothing for them.
-- `TLValidationJob` accepts only lists with exactly one signature (`TLValidatorTask`) and so rejects every countersigned list, `Number of signatures must be equal to 1 (currently : 2)` for `counter-control` and the algorithm error for `hybrid`. With its default strategy it still loads the services of every list, including the `tampered` ones. With `ExpirationAndSignatureCheckStrategy` it drops the lists whose signature fails. The LOTL is loaded without following its pointers, and its own signature behaves like those of the national lists.
+- `TLValidationJob` requires a list to hold exactly one signature (`TLValidatorTask`) and fails for every countersigned list, `Number of signatures must be equal to 1 (currently : 2)` for `counter-control` and the algorithm error for `hybrid`. With its default strategy it still loads the services of every list, including the `tampered` ones. With `ExpirationAndSignatureCheckStrategy` it drops the lists whose signature fails. The LOTL is loaded without following its pointers, and its own signature behaves like those of the national lists.
 - Every verifier rejects all 30 `tampered` lists. The cryptography package verifies both JAdES signatures, so DSS fails on the ML-DSA one for lack of support, not because of the token.
 - xmlsec1 1.3.13 is the latest release (26 October 2026). Its development branch adopted the URIs of the draft on 29 October 2026 (commit 74e9c1d), so a later release may verify the `pq` variant.
 - All variants are valid against the schema of ETSI TS 119 612 V2.4.1 with the XAdES schema loaded. A second `ds:Signature` element, as two parallel signatures would need, is not, because the schema admits one signature per list. An undeclared element inside the countersignature is reported as an error, which shows that the XAdES content is validated.
