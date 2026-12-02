@@ -1,0 +1,43 @@
+LOTL-signing certificates (anchors): 6
+  validity period in years: min 3.00, median 4.00, max 10.00
+  renewal due by 2029-12-31: 6, of which with a new key because of the RSA dates: 4
+  renewals due by 2029 that would stay valid beyond 2030-12-31: 4, beyond 2035-12-31: 1
+    anchor5  renewal 2027-04-26  period  3.00 y  ->  2030-04-25  RSA 1,900-2,999 bits
+    anchor4  renewal 2027-05-06  period  3.00 y  ->  2030-05-05  RSA 1,900-2,999 bits
+    anchor2  renewal 2027-11-17  period  4.00 y  ->  2031-11-17
+    anchor1  renewal 2028-05-30  period 10.00 y  ->  2038-05-30  RSA 1,900-2,999 bits
+    anchor3  renewal 2028-12-31  period  4.00 y  ->  2032-12-30  RSA 1,900-2,999 bits
+    anchor6  renewal 2029-12-17  period  4.00 y  ->  2033-12-17
+national list signer certificates: 29
+  validity period in years: min 1.00, median 3.00, max 10.00
+  renewal due by 2029-12-31: 25, of which with a new key because of the RSA dates: 11
+  renewals due by 2029 that would stay valid beyond 2030-12-31: 19, beyond 2035-12-31: 2
+    DE       renewal 2027-04-29  period  2.00 y  ->  2029-04-28
+    PT       renewal 2027-07-22  period  1.00 y  ->  2028-07-21
+    BE       renewal 2027-07-23  period  1.44 y  ->  2029-01-01
+    FR       renewal 2027-10-08  period  3.00 y  ->  2030-10-07  RSA 1,900-2,999 bits
+    HR       renewal 2028-02-05  period  2.00 y  ->  2030-02-04  RSA 1,900-2,999 bits
+    NL       renewal 2028-04-01  period  5.25 y  ->  2033-07-01
+    SE       renewal 2028-06-02  period  3.00 y  ->  2031-06-02  RSA 1,900-2,999 bits
+    EE       renewal 2028-07-24  period  9.49 y  ->  2038-01-21  RSA 1,900-2,999 bits
+    RO       renewal 2028-08-23  period  2.00 y  ->  2030-08-23  RSA 1,900-2,999 bits
+    ES       renewal 2028-10-29  period  5.00 y  ->  2033-10-28
+    BG       renewal 2028-11-23  period  3.00 y  ->  2031-11-23
+    LI       renewal 2028-11-28  period  4.00 y  ->  2032-11-28
+    FI       renewal 2028-12-16  period  3.67 y  ->  2032-08-17
+    CZ       renewal 2028-12-31  period  3.00 y  ->  2031-12-31  RSA 1,900-2,999 bits
+    IE       renewal 2028-12-31  period  3.00 y  ->  2031-12-31  RSA 1,900-2,999 bits
+    IS       renewal 2028-12-31  period  4.00 y  ->  2032-12-31  RSA 1,900-2,999 bits
+    IT       renewal 2028-12-31  period 10.00 y  ->  2038-12-31  RSA 1,900-2,999 bits
+    LV       renewal 2028-12-31  period  4.00 y  ->  2032-12-31  RSA 1,900-2,999 bits
+    NO       renewal 2028-12-31  period  3.00 y  ->  2032-01-02  RSA 1,900-2,999 bits
+    SI       renewal 2029-01-27  period  3.00 y  ->  2032-01-28
+    HU       renewal 2029-01-29  period  3.00 y  ->  2032-01-30
+    DK       renewal 2029-02-17  period  3.00 y  ->  2032-02-17
+    AT       renewal 2029-10-11  period  5.00 y  ->  2034-10-11
+    LU       renewal 2029-10-20  period  3.00 y  ->  2032-10-19
+    PL       renewal 2029-12-15  period  5.00 y  ->  2034-12-14
+    MT       renewal 2030-04-04  period  5.57 y  ->  2035-10-30
+    LT       renewal 2031-06-01  period  4.98 y  ->  2036-05-25
+    EL       renewal 2031-08-02  period  5.00 y  ->  2036-08-03
+    SK       renewal 2033-06-30  period  8.25 y  ->  2041-09-28

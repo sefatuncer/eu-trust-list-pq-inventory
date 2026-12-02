@@ -14,6 +14,7 @@ The tool downloads the EU list of trusted lists (LOTL) and every XML trusted lis
 | `inventory/size_projection.py` | Lower bound of list growth if every counted certificate gains an ML-DSA-65 counterpart, with exact DER re-encoding |
 | `inventory/fig_validity.py`, `inventory/fig_renewal.py` | Expiry-year chart and renewal calendar. They print the counts behind each chart and write the chart to a PDF and a PNG |
 | `inventory/counts_rsa_dates.py` | RSA keys of 1,900 to 2,999 bits against the dates of ETSI TS 119 312 V2.1.1 clause 8.4, expired certificates of granted services, service statuses |
+| `inventory/project_renewals.py` | Projects the classical renewals of the anchors and the national list signers if they keep their present validity periods |
 | `inventory/verify_signatures.py` | Verifies the XML signature of the LOTL and of every national list against the certificates that the LOTL names for it |
 | `inventory/add_manual_copy.py` | Adds a list that another client retrieved to a snapshot and records it in the manifest |
 | `data/tl-2026-12-02/` | Snapshot of 2 December 2026: the LOTL, 30 XML lists (29 national lists and the UK list) and `manifest.json` |
@@ -59,6 +60,7 @@ python -I inventory/size_projection.py stats $R/size-2026-12-02.json > $R/size-s
 python -I inventory/counts_keys.py $D $R/inventory-2026-12-02.json > $R/key-counts-2026-12-02.json
 python -I inventory/counts_rsa_dates.py $D > $R/rsa-dates-2026-12-02.txt
 python -I inventory/verify_signatures.py $D > $R/signatures-2026-12-02.txt
+python -I inventory/project_renewals.py $D > $R/renewals-2026-12-02.txt
 mkdir -p figures
 python -I inventory/fig_validity.py $R/inventory-2026-12-02.json figures/fig-validity.pdf > $R/fig-validity-counts.json
 python -I inventory/fig_renewal.py $D $R/inventory-2026-12-02.json $R/summary-2026-12-02.txt $R/list-counts-2026-12-02.txt figures/fig-renewal.pdf > $R/fig-renewal-counts.json
