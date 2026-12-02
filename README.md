@@ -75,4 +75,4 @@ A new snapshot is taken with `python -I inventory/inventory.py fetch data/tl-YYY
 
 ## Licence
 
-The code is under the MIT licence (`LICENSE`). The lists in `data/` belong to their publishers, see above.
+The code in `inventory/` is under the MIT licence (`LICENSE`). The lists in `data/`, and the data that `results/` extracts from them, remain subject to the terms of their publishers.
