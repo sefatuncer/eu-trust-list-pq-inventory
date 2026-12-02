@@ -13,6 +13,8 @@ The tool downloads the EU list of trusted lists (LOTL) and every XML trusted lis
 | `inventory/counts_keys.py` | Distinct keys, certificates issued in the 12 and 24 months before the snapshot, granted services without a certificate, list growth with ML-DSA-87 |
 | `inventory/size_projection.py` | Lower bound of list growth if every counted certificate gains an ML-DSA-65 counterpart, with exact DER re-encoding |
 | `inventory/fig_validity.py`, `inventory/fig_renewal.py` | Expiry-year chart and renewal calendar. They print the counts behind each chart and write the chart to a PDF and a PNG |
+| `inventory/counts_rsa_dates.py` | RSA keys of 1,900 to 2,999 bits against the dates of ETSI TS 119 312 V2.1.1 clause 8.4, expired certificates of granted services, service statuses |
+| `inventory/verify_signatures.py` | Verifies the XML signature of the LOTL and of every national list against the certificates that the LOTL names for it |
 | `inventory/add_manual_copy.py` | Adds a list that another client retrieved to a snapshot and records it in the manifest |
 | `data/tl-2026-12-02/` | Snapshot of 2 December 2026: the LOTL, 30 XML lists (29 national lists and the UK list) and `manifest.json` |
 | `results/` | Outputs of the commands below for this snapshot |
@@ -37,7 +39,8 @@ A trusted list anchors trust in the public key and name of a service rather than
 - Estonia: the server returned 403 to the inventory script. The list was retrieved with a second HTTP client and added with the logic of `add_manual_copy.py`. The manifest records it as "bridge plain HTTP fetch".
   - The stored copy has LF line endings.
   - Converting them to CRLF gives the SHA-256 that the operator publishes at `https://sr.riik.ee/tsl/estonian-tsl.sha2` (`0b59035b9936fbbdafa2d8b47cc6b76a0fe08f00b99375e207fbd06efe3317a4`).
-  - No TLS record exists for this copy.
+  - No TLS record exists for this copy. The TLS certificate of the server is recorded with the refused request.
+  - Its XML signature verifies against the signer certificates that the LOTL names for Estonia (`verify_signatures.py`).
 - `manifest.json` lists every download with its HTTP status, size, SHA-256, redirects and TLS server certificate.
 
 The XML files are the lists as published by the European Commission and the Member States. They are included only so that the counts can be reproduced, and they remain subject to the terms of their publishers.
@@ -54,6 +57,8 @@ python -I inventory/counts_lists.py $R/inventory-2026-12-02.json > $R/list-count
 python -I inventory/size_projection.py $D $R/inventory-2026-12-02.json > $R/size-2026-12-02.json
 python -I inventory/size_projection.py stats $R/size-2026-12-02.json > $R/size-stats-2026-12-02.txt
 python -I inventory/counts_keys.py $D $R/inventory-2026-12-02.json > $R/key-counts-2026-12-02.json
+python -I inventory/counts_rsa_dates.py $D > $R/rsa-dates-2026-12-02.txt
+python -I inventory/verify_signatures.py $D > $R/signatures-2026-12-02.txt
 mkdir -p figures
 python -I inventory/fig_validity.py $R/inventory-2026-12-02.json figures/fig-validity.pdf > $R/fig-validity-counts.json
 python -I inventory/fig_renewal.py $D $R/inventory-2026-12-02.json $R/summary-2026-12-02.txt $R/list-counts-2026-12-02.txt figures/fig-renewal.pdf > $R/fig-renewal-counts.json

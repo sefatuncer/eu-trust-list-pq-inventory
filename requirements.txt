@@ -1,2 +1,5 @@
+certifi==2026.11.20
 cryptography==51.0.0
+lxml==6.2.1
 matplotlib==3.11.2
+signxml==5.3.1

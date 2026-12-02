@@ -1,0 +1,12 @@
+service statuses (current, national lists): {'deprecatedatnationallevel': 190, 'granted': 2463, 'recognisedatnationallevel': 387, 'withdrawn': 2008}
+expired unique certificates of granted services: 611
+valid unique service certificates with RSA keys of 1,900 to 2,999 bits: 469 {2048: 469}
+  of which valid beyond 2028-12-31: 272 | listed by a CA/QC service: 66
+national list signers with such keys: 11 ['CZ', 'EE', 'FR', 'HR', 'IE', 'IS', 'IT', 'LV', 'NO', 'RO', 'SE']
+  of which valid beyond 2028-12-31: [('CZ', '2029-01-15'), ('IE', '2029-07-19'), ('IS', '2029-07-21'), ('IT', '2031-07-30'), ('LV', '2029-05-21'), ('NO', '2029-08-19')]
+LOTL signing certificate: RSA 2048 bits, valid until 2028-05-30
+LOTL signing certificate: RSA 4096 bits, valid until 2027-11-17
+LOTL signing certificate: RSA 2048 bits, valid until 2029-11-23
+LOTL signing certificate: RSA 2048 bits, valid until 2027-05-06
+LOTL signing certificate: RSA 2048 bits, valid until 2027-04-26
+LOTL signing certificate: RSA 4096 bits, valid until 2029-12-17
