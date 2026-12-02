@@ -81,9 +81,9 @@ def main(snap, inv, ozet, ek, out):
     print(json.dumps({name.replace("\n", " "): {"n": len(d), "after_2030": sum(x > Y2030 for x in d),
                                                  "dates": [x.date().isoformat() for x in d]} for name, d in rows}, indent=1))
 
-    plt.rcParams.update({"pdf.fonttype": 42, "ps.fonttype": 42, "font.family": "DejaVu Sans", "font.size": 7.5, "axes.edgecolor": AXIS,
+    plt.rcParams.update({"pdf.fonttype": 42, "ps.fonttype": 42, "font.family": "DejaVu Sans", "font.size": 8.5, "axes.edgecolor": AXIS,
                          "axes.labelcolor": INK2, "xtick.color": INK2, "ytick.color": INK})
-    fig, ax = plt.subplots(figsize=(3.5, 1.75), dpi=300)
+    fig, ax = plt.subplots(figsize=(3.5, 2.0), dpi=300)
     yr = lambda d: d.year + (d.timetuple().tm_yday - 0.5) / 365.25  # noqa: E731
     for i, (name, d) in enumerate(rows):
         y0 = len(rows) - 1 - i
@@ -92,10 +92,10 @@ def main(snap, inv, ozet, ek, out):
             ax.plot(yr(x), y0 + off, "o", ms=3.4, mfc=DOT, mec=DOT_EDGE, mew=0.4, zorder=3)
     for x, lab, ha, dx in ((2031.0, "end of 2030", "right", -0.3), (2036.0, "end of 2035", "left", 0.3)):
         ax.vlines(x, -0.45, len(rows) - 0.55, color=INK, linewidth=0.8, linestyle=(0, (3, 2)), zorder=2)
-        ax.text(x + dx, len(rows) - 0.5, lab, fontsize=7, color=INK, va="bottom", ha=ha)
+        ax.text(x + dx, len(rows) - 0.5, lab, fontsize=8, color=INK, va="bottom", ha=ha)
     ax.set_yticks(range(len(rows)))
     ax.set_yticklabels(["{}\n{} of {} after 2030".format(n, sum(x > Y2030 for x in d), len(d)) for n, d in rows][::-1],
-                       fontsize=7)
+                       fontsize=8)
     ax.set_ylim(-0.6, len(rows) - 0.15)
     ax.set_xlim(2026.0, 2052.5)
     ax.set_xticks([2026, 2030, 2035, 2040, 2045, 2050])

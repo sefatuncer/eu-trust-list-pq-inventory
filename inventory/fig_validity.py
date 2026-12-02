@@ -54,9 +54,9 @@ def main(src, out):
                       "by_type_after_2030": by_type_after30,
                       "years": {k: {y: counts[k][y] for y in years if counts[k][y]} for k in counts}}, indent=1))
 
-    plt.rcParams.update({"pdf.fonttype": 42, "ps.fonttype": 42, "font.family": "DejaVu Sans", "font.size": 7.5, "hatch.linewidth": 0.6,
+    plt.rcParams.update({"pdf.fonttype": 42, "ps.fonttype": 42, "font.family": "DejaVu Sans", "font.size": 8.5, "hatch.linewidth": 0.6,
                          "axes.edgecolor": AXIS, "axes.labelcolor": INK2, "xtick.color": INK2, "ytick.color": INK2})
-    fig, ax = plt.subplots(figsize=(3.5, 2.4), dpi=300)
+    fig, ax = plt.subplots(figsize=(3.5, 2.6), dpi=300)
     bottom = [0] * len(years)
     for key, label, color, hatch, ink in SERIES:
         vals = [counts[key][y] for y in years]
@@ -71,19 +71,19 @@ def main(src, out):
     for x, h in ((2030.5, 1.38), (2035.5, 1.17)):  # each line ends at its own label, so no label crosses a line
         ax.vlines(x, 0, ymax * h, color=INK, linewidth=0.8, linestyle=(0, (3, 2)), zorder=5)
     ax.text(2030.75, ymax * 1.36, "Valid after 2030: {:,} of {:,} ({:.0f}%)".format(after30, total, 100 * after30 / total),
-            color=INK, fontsize=7, va="top", ha="left")
+            color=INK, fontsize=8, va="top", ha="left")
     ax.text(2035.75, ymax * 1.15, "Valid after 2035: {:,} ({:.0f}%)".format(after35, 100 * after35 / total),
-            color=INK, fontsize=7, va="top", ha="left")
+            color=INK, fontsize=8, va="top", ha="left")
     ax.set_xlim(2025.4, 2054.6)
     ax.set_ylim(0, top)
-    ax.set_xticks([2026, 2030, 2035, 2040, 2045, 2050, 2054])
+    ax.set_xticks([2026, 2030, 2035, 2040, 2045, 2050])
     ax.set_ylabel("Certificates")
     ax.set_xlabel("Year in which the certificate expires")
     ax.grid(axis="y", color=GRID, linewidth=0.5, zorder=0)
     for side in ("top", "right", "left"):
         ax.spines[side].set_visible(False)
     ax.tick_params(length=0)
-    ax.legend(frameon=False, fontsize=7, loc="upper right", bbox_to_anchor=(1.0, 0.64), handlelength=1.4,
+    ax.legend(frameon=False, fontsize=8, loc="upper right", bbox_to_anchor=(1.0, 0.64), handlelength=1.4,
               labelcolor=INK)
     fig.tight_layout(pad=0.3)
     fig.savefig(out)
